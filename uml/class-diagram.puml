@@ -79,17 +79,17 @@ class "ReaderApiProperties" as ApiProperties <<constants>> <<green>> {
     +const VERSION: String = "3.0"
 }
 interface "ReaderApiFactory" as ReaderApiFactory <<blue>> {
-    +<color:blue>getCardReaderProvider() → CardReaderProvider
+    +<color:blue>getCardReaderRegistry() → CardReaderRegistry
 
     +<color:blue>createSingleCardSelectionManager() → SingleCardSelectionManager
     +<color:blue>createSequentialCardSelectionManager() → SequentialCardSelectionManager
     +<color:blue>createMultichannelCardSelectionManager() → MultichannelCardSelectionManager
 }
 
-interface "<color:blue>CardReaderProvider" as CardReaderProvider <<blue>> {
+interface "<color:blue>CardReaderRegistry" as CardReaderRegistry <<blue>> {
     +<color:blue>getReaderNames() → Set<String>
     +<color:blue>getReaders() → Set<CardReader>
-    +<color:blue>getReader(readerName: String) → CardReader?
+    +<color:blue>reader(readerName: String) → CardReader?
     +<color:blue>findReader(readerNameRegex: String) → CardReader?
 }
 
@@ -286,7 +286,7 @@ CardReaderEvent ....> ScheduledCardSelectionsResponse #C_USE : use >
 
 CardReaderEventHandler ..> CardReaderEvent #C_USE : use >
 
-CardReaderProvider ..> CardReader #C_LINK : provide >
+CardReaderRegistry ..> CardReader #C_LINK : provide >
 
 SingleCardSelectionResult ..> SmartCard #C_USE : use >
 
@@ -323,7 +323,7 @@ IsoCardTransactionManager .right.> MultichannelCardTransactionManager #C_LINK : 
 ' == LAYOUT ==
 
 ApiProperties -[hidden]- errors
-ReaderApiFactory -[hidden]right- CardReaderProvider
+ReaderApiFactory -[hidden]right- CardReaderRegistry
 BasicCardSelectionExtension -[hidden]- IsoCardSelectionExtension
 
 ' == STYLE ==
