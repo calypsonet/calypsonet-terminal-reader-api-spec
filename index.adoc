@@ -276,6 +276,24 @@ The *Purpose* row states, in one or two sentences, the responsibility of the typ
 obtained. It is meant to be scanned, not read: any content that requires structure or depth -- rules, lists,
 notes, value tables or examples -- is placed as prose below the table.
 
+==== Property tables
+
+The properties of a type -- its members read without an argument -- are gathered in a single table, whose
+columns are:
+
+[cols="^.^1h,.^5", grid=rows, frame=all]
+|===
+| Name        | The property's normalized name.
+| Type        | The property's data type.
+| Default     | The value the property takes when the application leaves it unset. Present only for a *Data* type, whose properties are set by the application when it builds the instance.
+| Since       | The version of the API in which the property was introduced.
+| Description | A normative description of the value the property reads.
+|===
+
+A property has neither parameter nor pre-condition, and raises no error: reading it is always legitimate, and
+the absence of a value is carried by the type, a nullable property reading `null`. An accessor that cannot
+answer under those terms is an operation, and is described by an operation table.
+
 ==== Operation tables
 
 Each operation defined in this document is described by a table of the form:
@@ -296,7 +314,11 @@ Each operation defined in this document is described by a table of the form:
 
 Within a `===` section, types are presented in the alphabetical order of their names.
 
-Within a type, the order follows the form of the presentation:
+Within a type, the blocks follow one another in this order: the identity table, the prose that extends it, the
+properties, then the operations. The prose states what the type is and how an instance is obtained, which the
+reader needs before the list of members.
+
+The order within each block follows the form of the presentation:
 
 * *properties* are presented in a single table, in the order of the UML class diagram
   (<<sec_class_diagram>>), grouped by subject. A table is read as a whole, so the grouping is what informs the
@@ -529,6 +551,24 @@ The runtime execution of the asynchronous mode -- the reader states and transiti
 <<sec_observation_lifecycle,Reader observation lifecycle>>.
 
 [[sec_observation_lifecycle]]
+[[sec_smartcard_lifecycle]]
+=== SmartCard lifecycle
+
+A <<type_SmartCard,`SmartCard`>> is *active* between its creation, as the result of a successful selection case,
+and the occurrence of any of the following events, at which point the reader *deactivates* it --
+<<prop_SmartCard_isActive,`isActive`>> then reads `false` -- and releases its reference:
+
+* a *new selection in single-channel mode*: the previous smart cards become obsolete;
+* an *explicit channel closure request* through
+  <<type_MultichannelCardTransactionManager,`MultichannelCardTransactionManager.closeChannel`>> or
+  `processCommandsAndCloseChannel`;
+* a call to <<op_CardReader_endCardProcessing,`CardReader.endCardProcessing`>>;
+* an error indicating that the card is no longer contactable (`CardCommunication` or `ReaderCommunication`).
+
+Until then, the reader holds the references to the `SmartCard` instances produced by the last successful
+selection. Once a smart card has been deactivated, any further attempt to use it is detected prior to any actual
+exchange with the card.
+
 === Reader observation lifecycle
 
 An <<type_ObservableCardReader,`ObservableCardReader`>> tracks card insertion and removal through an internal state
@@ -891,7 +931,7 @@ match.
 
 Each successful selection case has been placed on its own logical channel. All the smart cards exposed by the result
 are active in parallel; the one placed on the basic channel, if any, is identified through
-<<op_IsoSmartCard_isBasicChannel,`IsoSmartCard.isBasicChannel`>>.
+<<prop_IsoSmartCard_isBasicChannel,`IsoSmartCard.isBasicChannel`>>.
 
 [cols="^.^1,^.^1,^.^1,^.^1,.^5", options="header"]
 |===
@@ -1014,6 +1054,21 @@ identified by the `selectionCaseId` supplied at preparation. `selectionCaseId` a
 | Purpose    | Represents a card reader capable of driving the underlying hardware to manage card detection.
 |===
 
+[cols="^.^1,^.^1,^.^1,.^5", options="header"]
+|===
+| Name | Type | Since | Description
+
+| [[prop_CardReader_name]] `name`
+| `String`
+| 3.0
+| Name of the reader: a non-empty `String` identifying it, stable for the lifetime of the reader instance.
+
+| [[prop_CardReader_isContactless]] `isContactless`
+| `Boolean`
+| 3.0
+| Indicates whether the card communication mode is contactless.
+|===
+
 [[op_CardReader_endCardProcessing]]
 ===== End Card Processing
 
@@ -1055,19 +1110,6 @@ reported: the operation returns normally, and the condition surfaces at the next
 | Errors         | None.
 |===
 
-[[op_CardReader_getName]]
-===== Get Name
-
-[cols="^.^1h,.^5", grid=rows, frame=all]
-|===
-| Signature      | `getName() -> String`
-| Since          | 1.0
-| Description    | Returns the name of the reader.
-| Returns        | A non-empty `String` identifying the reader. The value is stable for the lifetime of the reader instance.
-| Pre-conditions | None.
-| Errors         | None.
-|===
-
 [[op_CardReader_isCardPresent]]
 ===== Is Card Present
 
@@ -1096,19 +1138,6 @@ report a card that is not there.
 | Errors         | <<type_ReaderCommunication,`ReaderCommunication`>> -- if the communication with the reader has failed.
 |===
 
-[[op_CardReader_isContactless]]
-===== Is Contactless
-
-[cols="^.^1h,.^5", grid=rows, frame=all]
-|===
-| Signature      | `isContactless() -> Boolean`
-| Since          | 1.0
-| Description    | Indicates whether the card communication mode is contactless.
-| Returns        | `true` if the communication mode is contactless, `false` otherwise.
-| Pre-conditions | None.
-| Errors         | None.
-|===
-
 [[type_CardReaderRegistry]]
 ==== Card Reader Registry
 
@@ -1130,6 +1159,22 @@ enumeration of the readers nor the retrieval of one by name communicates with a 
 operations therefore raises an error, and an empty result means that no reader is registered -- not that the
 environment could not be questioned.
 
+[cols="^.^1,^.^1,^.^1,.^5", options="header"]
+|===
+| Name | Type | Since | Description
+
+| [[prop_CardReaderRegistry_readerNames]] `readerNames`
+| `Set<String>`
+| 3.0
+| Names of all readers currently registered in the execution environment; empty if no reader is registered.
+
+| [[prop_CardReaderRegistry_readers]] `readers`
+| `Set<CardReader>`
+| 3.0
+| All readers currently registered in the execution environment, as <<type_CardReader,`CardReader`>> references;
+  empty if no reader is registered.
+|===
+
 [[op_CardReaderRegistry_findReader]]
 ===== Find Reader
 
@@ -1147,32 +1192,6 @@ environment could not be questioned.
   *Argument* -- the supplied string is a valid regular expression.
 | Errors         | None.
 | See also       | <<op_CardReaderRegistry_reader,`reader`>> -- when the exact name is known.
-|===
-
-[[op_CardReaderRegistry_getReaderNames]]
-===== Get Reader Names
-
-[cols="^.^1h,.^5", grid=rows, frame=all]
-|===
-| Signature      | `getReaderNames() -> Set<String>`
-| Since          | 3.0
-| Description    | Returns the names of all readers currently registered in the execution environment.
-| Returns        | A `Set` of reader names; empty if no reader is registered.
-| Pre-conditions | None.
-| Errors         | None.
-|===
-
-[[op_CardReaderRegistry_getReaders]]
-===== Get Readers
-
-[cols="^.^1h,.^5", grid=rows, frame=all]
-|===
-| Signature      | `getReaders() -> Set<CardReader>`
-| Since          | 3.0
-| Description    | Returns all readers currently registered in the execution environment.
-| Returns        | A `Set` of <<type_CardReader,`CardReader`>> references; empty if no reader is registered.
-| Pre-conditions | None.
-| Errors         | None.
 |===
 
 [[op_CardReaderRegistry_reader]]
@@ -1531,6 +1550,17 @@ The `ReaderApiFactory` is the single entry point through which the application i
 the API. It is provided as a single instance. Its `create` operations each return a fresh, fully initialised
 object, whereas `getCardReaderRegistry` gives access to the `CardReaderRegistry` of the execution environment.
 
+[cols="^.^1,^.^1,^.^1,.^5", options="header"]
+|===
+| Name | Type | Since | Description
+
+| [[prop_ReaderApiFactory_cardReaderRegistry]] `cardReaderRegistry`
+| `CardReaderRegistry`
+| 3.0
+| The <<type_CardReaderRegistry,`CardReaderRegistry`>> of the execution environment, giving standardised access
+  to the readers available in it. Successive reads return the same instance.
+|===
+
 [[op_ReaderApiFactory_createMultichannelCardSelectionManager]]
 ===== Create Multichannel Card Selection Manager
 
@@ -1566,19 +1596,6 @@ object, whereas `getCardReaderRegistry` gives access to the `CardReaderRegistry`
 | Since          | 3.0
 | Description    | Creates a <<type_SingleCardSelectionManager,`SingleCardSelectionManager`>>, the service used to prepare and execute a card selection scenario stopping at the first successful selection case.
 | Returns        | A <<type_SingleCardSelectionManager,`SingleCardSelectionManager`>>.
-| Pre-conditions | None.
-| Errors         | None.
-|===
-
-[[op_ReaderApiFactory_getCardReaderRegistry]]
-===== Get Card Reader Registry
-
-[cols="^.^1h,.^5", grid=rows, frame=all]
-|===
-| Signature      | `getCardReaderRegistry() -> CardReaderRegistry`
-| Since          | 3.0
-| Description    | Returns the <<type_CardReaderRegistry,`CardReaderRegistry`>> of the execution environment, giving standardised access to the readers available in it. Successive calls return the same instance.
-| Returns        | A <<type_CardReaderRegistry,`CardReaderRegistry`>>.
 | Pre-conditions | None.
 | Errors         | None.
 |===
@@ -2047,32 +2064,21 @@ In addition to the inherited power-on data, an `IsoSmartCard` exposes the respon
 command. Both the power-on data and the *Select Application* response are optional, but at least one of them is
 always present.
 
-[[op_IsoSmartCard_getSelectApplicationResponse]]
-===== Get Select Application Response
-
-[cols="^.^1h,.^5", grid=rows, frame=all]
+[cols="^.^1,^.^1,^.^1,.^5", options="header"]
 |===
-| Signature      | `getSelectApplicationResponse() -> ByteArray?`
-| Since          | 1.0
-| Description    | Returns the data received from the card in response to the *Select Application* command, including the status word.
-| Returns        | The non-empty response bytes, or `null` if no *Select Application* command has been performed.
-| Pre-conditions | None.
-| Errors         | None.
-|===
+| Name | Type | Since | Description
 
-[[op_IsoSmartCard_isBasicChannel]]
-===== Is Basic Channel
+| [[prop_IsoSmartCard_selectApplicationResponse]] `selectApplicationResponse`
+| `ByteArray?`
+| 3.0
+| Data received from the card in response to the *Select Application* command, including the status word.
+  Non-empty, or `null` if no *Select Application* command has been performed.
 
-[cols="^.^1h,.^5", grid=rows, frame=all]
-|===
-| Signature      | `isBasicChannel() -> Boolean`
-| Since          | 3.0
-| Description
-| Indicates whether this smart card is attached to the basic channel (channel `0`) of the underlying ISO/IEC 7816-4
-  card, or to an additional logical channel.
-| Returns        | `true` if attached to the basic channel, `false` if attached to an additional logical channel.
-| Pre-conditions | None.
-| Errors         | None.
+| [[prop_IsoSmartCard_isBasicChannel]] `isBasicChannel`
+| `Boolean`
+| 3.0
+| Indicates whether this smart card is attached to the basic channel (channel 0) of the underlying
+  ISO/IEC 7816-4 card, or to an additional logical channel.
 |===
 
 [[type_MultichannelCardTransactionManager]]
@@ -2140,15 +2146,15 @@ This contract MAY be obtained either:
 Card extensions implement (and may extend) this interface to expose the data they collected during the
 selection.
 
-[[op_SmartCard_getPowerOnData]]
-===== Get Power On Data
-
-[cols="^.^1h,.^5", grid=rows, frame=all]
+[cols="^.^1,^.^1,^.^1,.^5", options="header"]
 |===
-| Signature      | `getPowerOnData() -> String?`
-| Since          | 1.0
-| Description
-a| Returns the card's power-on data, as collected by the reader at the moment the card was inserted.
+| Name | Type | Since | Description
+
+| [[prop_SmartCard_powerOnData]] `powerOnData`
+| `String?`
+| 3.0
+a| The card's power-on data, as collected by the reader at the moment the card was inserted; `null` if no
+power-on data is available.
 
 * For a contact reader, this is the Answer To Reset (ATR) defined by ISO/IEC 7816.
 * For a contactless reader, the reader decides what this data is. Some contactless readers provide a virtual
@@ -2158,41 +2164,12 @@ a| Returns the card's power-on data, as collected by the reader at the moment th
 
 Because this data varies from one reader to another, it is exposed here as a `String` that MAY be either a
 hexadecimal string or any other relevant representation.
-| Returns        | The non-empty power-on data, or `null` if no power-on data is available.
-| Pre-conditions | None.
-| Errors         | None.
-|===
 
-[[sec_smartcard_lifecycle]]
-
-[[op_SmartCard_isActive]]
-===== Is Active
-
-[cols="^.^1h,.^5", grid=rows, frame=all]
-|===
-| Signature      | `isActive() -> Boolean`
-| Since          | 3.0
-| Description
-a| Returns whether this smart card is currently active on its logical channel.
-
-A smart card is considered *active* between its creation (as the result of a successful selection case) and the
-occurrence of any of the following events, at which point the reader *deactivates* it (`isActive()` returns
-`false`) and releases its reference:
-
-* a *new selection in single-channel mode* (the previous smart cards become obsolete);
-* an *explicit channel closure request* through
-  <<type_MultichannelCardTransactionManager,`MultichannelCardTransactionManager.closeChannel`>> or
-  `processCommandsAndCloseChannel`;
-* a call to <<type_ObservableCardReader,`ObservableCardReader.endCardProcessing`>>;
-* an error indicating that the card is no longer contactable (`CardCommunication` or
-  `ReaderCommunication`).
-
-Until then, the reader holds the references to the `SmartCard` instances produced by the last successful
-selection. Once a smart card has been deactivated, any further attempt to use it is detected prior to any
-actual exchange with the card.
-| Returns        | `true` if the smart card is active, `false` otherwise.
-| Pre-conditions | None.
-| Errors         | None.
+| [[prop_SmartCard_isActive]] `isActive`
+| `Boolean`
+| 3.0
+| Indicates whether this smart card is currently active on its logical channel. See
+  <<sec_smartcard_lifecycle,the `SmartCard` lifecycle>>.
 |===
 
 === Enumerations
@@ -2424,7 +2401,7 @@ layer.
 
 | Contactless
 | Declared by the reader
-| Each <<type_CardReader,`CardReader`>> declares its interface through <<op_CardReader_isContactless,`isContactless`>>; the requirements of this context apply to the readers that declare a contactless interface.
+| Each <<type_CardReader,`CardReader`>> declares its interface through <<prop_CardReader_isContactless,`isContactless`>>; the requirements of this context apply to the readers that declare a contactless interface.
 |===
 
 The entries below give, for each requirement reviewed, the contexts it carries and the way this specification

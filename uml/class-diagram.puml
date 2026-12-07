@@ -79,7 +79,7 @@ class "ReaderApiProperties" as ApiProperties <<constants>> <<green>> {
     +const VERSION: String = "3.0"
 }
 interface "ReaderApiFactory" as ReaderApiFactory <<blue>> {
-    +<color:blue>getCardReaderRegistry() → CardReaderRegistry
+    +<color:blue>val cardReaderRegistry: CardReaderRegistry
 
     +<color:blue>createSingleCardSelectionManager() → SingleCardSelectionManager
     +<color:blue>createSequentialCardSelectionManager() → SequentialCardSelectionManager
@@ -87,16 +87,16 @@ interface "ReaderApiFactory" as ReaderApiFactory <<blue>> {
 }
 
 interface "<color:blue>CardReaderRegistry" as CardReaderRegistry <<blue>> {
-    +<color:blue>getReaderNames() → Set<String>
-    +<color:blue>getReaders() → Set<CardReader>
+    +<color:blue>val readerNames: Set<String>
+    +<color:blue>val readers: Set<CardReader>
     +<color:blue>reader(readerName: String) → CardReader?
     +<color:blue>findReader(readerNameRegex: String) → CardReader?
 }
 
 ' SERVICE
 interface CardReader {
-    +getName() → String
-    +isContactless() → Boolean
+    +<color:blue>val name: String
+    +<color:blue>val isContactless: Boolean
 
     +isCardPresent() → Boolean
     {method} <size:10><color:#7F8C8D>    ⚠ errors: ReaderCommunication</color></size>
@@ -221,12 +221,12 @@ package "selection" as selectionApi {
         interface "<color:blue>IsoCardSelectionExtension" as IsoCardSelectionExtension <<red>> <<blue>> {
         }
         interface "SmartCard" as SmartCard <<red>> {
-            +getPowerOnData() → String?
-            +<color:blue>isActive() → Boolean
+            +<color:blue>val powerOnData: String?
+            +<color:blue>val isActive: Boolean
         }
         interface "IsoSmartCard" as IsoSmartCard <<red>> extends SmartCard {
-            +getSelectApplicationResponse() → ByteArray?
-            +<color:blue>isBasicChannel() → Boolean
+            +<color:blue>val selectApplicationResponse: ByteArray?
+            +<color:blue>val isBasicChannel: Boolean
         }
     }
     class "<color:blue>SingleCardSelectionResult" as SingleCardSelectionResult <<data>> <<green>> {
