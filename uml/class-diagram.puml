@@ -195,9 +195,9 @@ package "selection" as selectionApi {
         +val powerOnDataRegex: String? = null
     }
     class "IsoCardSelector" as IsoCardSelector <<data>> <<green>> implements CardSelector {
+        +val dfName: ByteArray? = null
         +<color:blue>val cardType: <back:yellow>CardType</back>? = null
         +val powerOnDataRegex: String? = null
-        +val dfName: ByteArray? = null
         +val fileOccurrence: FileOccurrence = FileOccurrence.FIRST
         +val fileControlInformation: FileControlInformation = FileControlInformation.FCI
     }
