@@ -98,7 +98,7 @@ include::assets/layout/_colophon.adoc[]
 [abstract]
 == Abstract
 
-This document is the official technical specification of the **{doc-name}** standardised
+This document is the official technical specification of the **{doc-name}** standardized
 by the **{organization}** (CNA).
 It defines, in a language-agnostic way (using a notation inspired by the Kotlin language), the interfaces,
 classes, enumerations, errors, structural relationships and behavioural requirements that any conforming
@@ -162,7 +162,7 @@ file at the root of the source repository.
 
 === Purpose
 
-The {doc-name} defines a standardised set of contracts allowing terminal applications to interact with card
+The {doc-name} defines a standardized set of contracts allowing terminal applications to interact with card
 readers and the cards presented to them, independently of:
 
 * the underlying reader hardware (contact, contactless, virtual, etc.),
@@ -225,7 +225,7 @@ that the product or the application declares, while `...Available` states that t
 the present context.
 
 An accessor names what it gives, and never carries a `get` prefix: a parameterless one is a property, and a
-parameterised one is an operation whose name states what it returns. An operation that is not an accessor
+parameterized one is an operation whose name states what it returns. An operation that is not an accessor
 names its act.
 
 An SPI type of a public API carries no `Spi` suffix: its namespace and its name already state the role. The
@@ -331,7 +331,7 @@ Each operation defined in this document is described by a table of the form:
 |===
 | Signature      | The operation's signature.
 | Since          | The version of the API in which the operation was introduced.
-| Description    | A normative description of the operation's behaviour.
+| Description    | A normative description of the operation's behavior.
 | Parameters     | A description of each input parameter.
 | Returns        | A description of the returned value, if any.
 | Pre-conditions | The conditions the caller MUST satisfy before invoking the operation, each prefixed by its nature.
@@ -383,10 +383,10 @@ not restated for each operation:
 
 Unless explicitly stated otherwise, the stateful types defined by this specification are *not* thread-safe. A
 given instance MUST be accessed from a single thread at a time; concurrent use of the same instance without
-external synchronisation results in undefined behaviour. Distinct instances MAY be used concurrently.
+external synchronization results in undefined behavior. Distinct instances MAY be used concurrently.
 
-Handing an instance or a value to another thread MUST be synchronised in its own right, whether or not what is
-handed over is stateful: without that synchronisation, the second thread may observe only part of what the
+Handing an instance or a value to another thread MUST be synchronized in its own right, whether or not what is
+handed over is stateful: without that synchronization, the second thread may observe only part of what the
 first wrote. A value a *Data* type owns is no exception: that no party modifies it does not make its bytes
 visible to a thread that did not write them.
 
@@ -397,7 +397,7 @@ under the `Mutable` exception of *Value ownership*. They MUST then be used from 
 These rules bind the caller's threads. Where this specification states that an activity of the implementation
 runs on a thread of its own -- the monitoring job of an observable reader, which the *Terminal Reader API*
 defines and which may detect a card removal while card processing runs on another thread -- the implementation
-MUST synchronise what that activity touches. It MUST likewise synchronise any link it creates between two
+MUST synchronize what that activity touches. It MUST likewise synchronize any link it creates between two
 instances where this specification states none.
 
 === References and Resources
@@ -501,7 +501,7 @@ is backward-compatible per that API's evolution policy.
 | RFC  | Request For Comments
 | SPI  | Service Provider Interface
 | STA  | Smart Ticketing Alliance
-| UML  | Unified Modelling Language
+| UML  | Unified Modeling Language
 |===
 
 // =============================================================================
@@ -568,7 +568,7 @@ A card selection scenario -- prepared through one of the card selection managers
 two ways, chosen according to the reader capability and the use case.
 
 [NOTE]
-This section is _informative_. It gives an end-to-end view of the two modes; the normative behaviour of each
+This section is _informative_. It gives an end-to-end view of the two modes; the normative behavior of each
 operation is defined in the sections of the card selection managers.
 
 Synchronous (explicit)::
@@ -676,14 +676,14 @@ documented in <<annex_external_requirements>>.
 [[sec_power_and_field]]
 === Card power and RF field
 
-Between two transactions, a terminal often needs the card to be *de-energised*: to bring a security module back to
+Between two transactions, a terminal often needs the card to be *de-energized*: to bring a security module back to
 a known state, to comply with a power budget, or simply to make sure that the next card starts from a clean state.
 Hardware differs widely on that point, and this specification therefore describes *effects*, never capabilities.
 
 Four operations carry such an effect:
 
-* <<op_CardReader_isCardPresent,`isCardPresent`>> MAY require the card to be energised in order to answer; it
-  never de-energises a card that is already powered. On a contactless reader it switches the field
+* <<op_CardReader_isCardPresent,`isCardPresent`>> MAY require the card to be energized in order to answer; it
+  never de-energizes a card that is already powered. On a contactless reader it switches the field
   on, and that field stays on, when a card answers, until the processing cycle is ended;
 * <<op_ObservableCardReader_startCardDetection,`startCardDetection`>> applies the energy that the polling needs:
   the field on a contactless reader, and, on a contact reader, the power of a card already present in the slot;
@@ -699,7 +699,7 @@ does nothing for the rest. No error is raised, and nothing in the API tells the 
 place -- a `WARN`-level message is typically logged. An application MUST NOT rely on these effects for a security
 purpose; it relies on them to leave the reader in a sane state.
 
-The following table summarises the state targeted after each call. *On* means that the energy is applied -- the
+The following table summarizes the state targeted after each call. *On* means that the energy is applied -- the
 card is powered on a contact reader, the field is on on a contactless reader; *Off* means that it is not; *Held*
 means that the preceding state is left unchanged for the time being.
 
@@ -734,7 +734,7 @@ means that the preceding state is left unchanged for the time being.
 
 Three readings of this table deserve to be made explicit:
 
-* on a contact reader, whether the presence test energises the card is left to the reader, which is why that cell
+* on a contact reader, whether the presence test energizes the card is left to the reader, which is why that cell
   is the only one that is not determined by this specification;
 * a card already present when detection starts is processed as a newly detected one; a card that no selection
   case retains leads the reader straight to the removal phase;
@@ -842,7 +842,7 @@ is rejected as soon as one of them does not match.
 | <<type_DetectionMode,`DetectionMode`>>
 | `DetectionMode.REPEATING`
 | 3.0
-| Governs the reader behaviour once a card-processing cycle has terminated. With `REPEATING`, the reader
+| Governs the reader behavior once a card-processing cycle has terminated. With `REPEATING`, the reader
   automatically resumes polling and waits for the next card insertion, enabling continuous, unattended
   operation. With `SINGLE_SHOT`, the reader stops detection after the current cycle; a new call to
   <<op_ObservableCardReader_startCardDetection,`startCardDetection`>> is required before another card can
@@ -1172,14 +1172,14 @@ communication mode (see `isContactless`): on a *contact* reader, a card is prese
 in the slot; on a *contactless* reader, a card is present when it lies within range of the antenna (in the RF
 field).
 
-Answering MAY require the card to be energised; conversely, an implementation MAY defer the power-on until the
-first exchange with the card. The operation never de-energises a card that is already powered. On a contactless
+Answering MAY require the card to be energized; conversely, an implementation MAY defer the power-on until the
+first exchange with the card. The operation never de-energizes a card that is already powered. On a contactless
 reader it switches the field on; when a card answers, the field stays on until the processing cycle is ended by
 <<op_CardReader_endCardProcessing,`endCardProcessing`>>. These effects are provided on a *best-effort* basis (see
 <<sec_power_and_field,Card power and RF field>>).
 
 On a contact reader that has no presence switch, the presence of a card cannot be observed directly: the reader
-either answers `true` by default, or attempts to energise the card and answers according to the outcome. An
+either answers `true` by default, or attempts to energize the card and answers according to the outcome. An
 <<type_ObservableCardReader,`ObservableCardReader`>> uses the second approach, so that its detection does not
 report a card that is not there.
 | Returns        | `true` if a card is present -- inserted for a contact reader, or within the field for a contactless reader -- `false` otherwise.
@@ -1196,7 +1196,7 @@ report a card that is not there.
 | Kind       | Interface
 | Namespace  | `reader`
 | Since      | 3.0
-| Purpose    | Standardised, read-only view of the card readers registered in the execution environment: their enumeration, their retrieval by name and their search.
+| Purpose    | Standardized, read-only view of the card readers registered in the execution environment: their enumeration, their retrieval by name and their search.
 |===
 
 The `CardReaderRegistry` is obtained from the <<type_ReaderApiFactory,`ReaderApiFactory`>>. It offers an
@@ -1267,7 +1267,7 @@ environment could not be questioned.
 | Kind       | Interface
 | Namespace  | `reader.selection`
 | Since      | 1.0
-| Purpose    | Common contract of the card selection managers: preparation of the card selection scenario and export/import of the scenario and of its processed result. An instance is obtained through one of the specialised managers created by the <<type_ReaderApiFactory,`ReaderApiFactory`>>.
+| Purpose    | Common contract of the card selection managers: preparation of the card selection scenario and export/import of the scenario and of its processed result. An instance is obtained through one of the specialized managers created by the <<type_ReaderApiFactory,`ReaderApiFactory`>>.
 |===
 
 A *card selection scenario* is composed of one or more *selection cases*, each identified by an application-chosen
@@ -1286,12 +1286,12 @@ therefore describe how the scenario is executed and how many selections are reta
 term *card* is kept throughout the API because a selection case also targets cards that host no application, such
 as storage cards, where the selection targets the card itself.
 
-The selection mode is not a parameter of the execution: it is carried by the type of the manager, each specialised
+The selection mode is not a parameter of the execution: it is carried by the type of the manager, each specialized
 manager being obtained from its own factory operation and producing its own result type.
 
 [cols="^.^2,.^4,^.^2,^.^2", options="header"]
 |===
-| Manager | Behaviour | Execution | Result
+| Manager | Behavior | Execution | Result
 
 | <<type_SingleCardSelectionManager,`SingleCardSelectionManager`>>
 | Single-channel. Stops at the first successful selection case.
@@ -1312,7 +1312,7 @@ manager being obtained from its own factory operation and producing its own resu
 
 This interface carries the operations common to the three modes. The operations whose result depends on the mode --
 execution, scheduling, parsing of a scheduled response and import of a processed scenario -- are defined by each
-specialised manager. See <<sec_card_selection_modes,Card selection modes>> for an end-to-end view of the synchronous
+specialized manager. See <<sec_card_selection_modes,Card selection modes>> for an end-to-end view of the synchronous
 and asynchronous flows.
 
 A scenario is considered *prepared* once at least one selection case has been appended via
@@ -1508,7 +1508,7 @@ explicit execution is available: scheduled selection is not supported in multi-c
 |===
 
 The observation contract is co-located with the start of detection: a single call to `startCardDetection` provides
-both the <<type_CardDetectionSettings,`CardDetectionSettings`>> that govern the polling behaviour and the
+both the <<type_CardDetectionSettings,`CardDetectionSettings`>> that govern the polling behavior and the
 <<type_CardReaderEventHandler,`CardReaderEventHandler`>> that receives the resulting events.
 
 The reader's complete insertion/processing/removal lifecycle -- including when each observation event is produced -- is described in <<sec_observation_lifecycle,Reader observation lifecycle>>.
@@ -1596,7 +1596,7 @@ The reader's complete insertion/processing/removal lifecycle -- including when e
 |===
 
 The `ReaderApiFactory` is the single entry point through which the application instantiates the public types of
-the API. It is provided as a single instance. Its `create` operations each return a fresh, fully initialised
+the API. It is provided as a single instance. Its `create` operations each return a fresh, fully initialized
 object, whereas `getCardReaderRegistry` gives access to the `CardReaderRegistry` of the execution environment.
 
 [cols="^.^1,^.^1,^.^1,.^5", options="header"]
@@ -1606,7 +1606,7 @@ object, whereas `getCardReaderRegistry` gives access to the `CardReaderRegistry`
 | [[prop_ReaderApiFactory_cardReaderRegistry]] `cardReaderRegistry`
 | `CardReaderRegistry`
 | 3.0
-| The <<type_CardReaderRegistry,`CardReaderRegistry`>> of the execution environment, giving standardised access
+| The <<type_CardReaderRegistry,`CardReaderRegistry`>> of the execution environment, giving standardized access
   to the readers available in it. Successive reads return the same instance.
 |===
 
@@ -1721,7 +1721,7 @@ MUST be used instead. The scenario can be executed explicitly, on a card already
 `{nbsp}{nbsp}{nbsp}{nbsp}scheduledCardSelectionsResponse: ScheduledCardSelectionsResponse` +
 `) -> SequentialCardSelectionResult`
 | Since          | 3.0
-| Description    | Analyses the responses provided by a <<type_CardReaderEvent,`CardReaderEvent`>> following the insertion of a card and the execution of the selection scenario scheduled with `scheduleCardSelectionScenario`.
+| Description    | Analyzes the responses provided by a <<type_CardReaderEvent,`CardReaderEvent`>> following the insertion of a card and the execution of the selection scenario scheduled with `scheduleCardSelectionScenario`.
 | Parameters     | `scheduledCardSelectionsResponse` (<<type_ScheduledCardSelectionsResponse,`ScheduledCardSelectionsResponse`>>) -- the card selection scenario execution response.
 | Returns        | A <<type_SequentialCardSelectionResult,`SequentialCardSelectionResult`>>.
 | Pre-conditions | *Argument* -- every parameter is non-`null`.
@@ -1856,7 +1856,7 @@ most one smart card. The scenario can be executed explicitly, on a card already 
 `{nbsp}{nbsp}{nbsp}{nbsp}scheduledCardSelectionsResponse: ScheduledCardSelectionsResponse` +
 `) -> SingleCardSelectionResult`
 | Since          | 3.0
-| Description    | Analyses the responses provided by a <<type_CardReaderEvent,`CardReaderEvent`>> following the insertion of a card and the execution of the selection scenario scheduled with `scheduleCardSelectionScenario`.
+| Description    | Analyzes the responses provided by a <<type_CardReaderEvent,`CardReaderEvent`>> following the insertion of a card and the execution of the selection scenario scheduled with `scheduleCardSelectionScenario`.
 | Parameters     | `scheduledCardSelectionsResponse` (<<type_ScheduledCardSelectionsResponse,`ScheduledCardSelectionsResponse`>>) -- the card selection scenario execution response.
 | Returns        | A <<type_SingleCardSelectionResult,`SingleCardSelectionResult`>>.
 | Pre-conditions | *Argument* -- every parameter is non-`null`.
@@ -2025,7 +2025,7 @@ This SPI unifies the reception of nominal events (`onReaderEvent`) and of fatal 
 
 To exchange data with a card, the application first prepares the commands to transmit (via the operations of
 the consuming card extension) and then processes them. The preparation step allows commands to be grouped to
-minimise network exchanges, which is especially valuable in distributed architectures. The
+minimize network exchanges, which is especially valuable in distributed architectures. The
 <<type_SmartCard,`SmartCard`>> registered with the manager is updated after each data exchange with the card.
 
 [[op_CardTransactionManager_processCommands]]
@@ -2207,7 +2207,7 @@ power-on data is available.
 
 * For a contact reader, this is the Answer To Reset (ATR) defined by ISO/IEC 7816.
 * For a contactless reader, the reader decides what this data is. Some contactless readers provide a virtual
-  ATR (partially standardised by the PC/SC standard), while other devices may have their own definition,
+  ATR (partially standardized by the PC/SC standard), while other devices may have their own definition,
   including for example elements from the anti-collision stage of ISO/IEC 14443 (ATQA, ATQB, ATS, SAK, etc.)
   or any proprietary definitions.
 
@@ -2296,7 +2296,7 @@ In the reader observation lifecycle, this policy determines whether a detected c
 | Kind       | Enumeration
 | Namespace  | `reader`
 | Since      | 3.0
-| Purpose    | Defines the behaviour to apply after a card processing cycle has terminated.
+| Purpose    | Defines the behavior to apply after a card processing cycle has terminated.
 |===
 
 In the reader observation lifecycle, this setting is the guard that decides whether detection resumes after a card-processing cycle -- see <<sec_observation_lifecycle,Reader observation lifecycle>>.
