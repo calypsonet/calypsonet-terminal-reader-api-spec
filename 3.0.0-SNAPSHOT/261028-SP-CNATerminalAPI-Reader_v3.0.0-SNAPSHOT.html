@@ -1198,6 +1198,10 @@ prescribed in this document,</p>
 </ol>
 </div>
 <div class="paragraph">
+<p>Every part of this document is normative except its annexes and the sections it explicitly marks as
+<em>informative</em>: those explain, illustrate or record a position, and carry no conformance requirement.</p>
+</div>
+<div class="paragraph">
 <p>Throughout this specification, the key words <strong>MUST</strong>, <strong>MUST NOT</strong>, <strong>SHOULD</strong>, <strong>SHOULD NOT</strong>, <strong>RECOMMENDED</strong>,
 <strong>MAY</strong> and <strong>OPTIONAL</strong> are to be interpreted as described in <a href="#ref_rfc2119">RFC 2119</a> and <a href="#ref_rfc8174">RFC 8174</a> when, and only when,
 they appear in all capitals.</p>
@@ -1273,19 +1277,9 @@ semantic intent rather than the syntactic form.</p>
 <td class="tableblock halign-left valign-middle"><p class="tableblock"><code>int</code>, <code>Int32</code>, <code>i32</code>.</p></td>
 </tr>
 <tr>
-<td class="tableblock halign-center valign-middle"><p class="tableblock"><code>Long</code></p></td>
-<td class="tableblock halign-left valign-middle"><p class="tableblock">Signed 64-bit integer.</p></td>
-<td class="tableblock halign-left valign-middle"><p class="tableblock"><code>long</code>, <code>Int64</code>, <code>i64</code>.</p></td>
-</tr>
-<tr>
 <td class="tableblock halign-center valign-middle"><p class="tableblock"><code>ByteArray</code></p></td>
 <td class="tableblock halign-left valign-middle"><p class="tableblock">Ordered sequence of octets.</p></td>
 <td class="tableblock halign-left valign-middle"><p class="tableblock"><code>byte[]</code>, <code>[u8]</code>, <code>bytes</code>.</p></td>
-</tr>
-<tr>
-<td class="tableblock halign-center valign-middle"><p class="tableblock"><code>List&lt;T&gt;</code></p></td>
-<td class="tableblock halign-left valign-middle"><p class="tableblock">Ordered collection of <code>T</code> values, may contain duplicates.</p></td>
-<td class="tableblock halign-left valign-middle"><p class="tableblock"><code>List&lt;T&gt;</code>, <code>Vec&lt;T&gt;</code>.</p></td>
 </tr>
 <tr>
 <td class="tableblock halign-center valign-middle"><p class="tableblock"><code>Set&lt;T&gt;</code></p></td>
@@ -1324,6 +1318,13 @@ semantic intent rather than the syntactic form.</p>
 </tr>
 </tbody>
 </table>
+<div class="paragraph">
+<p>This table is exhaustive. A type position&#8201;&#8212;&#8201;the <strong>Type</strong> column of a constants, property or common-property
+table, and the return type and each parameter type of a signature&#8201;&#8212;&#8201;holds one of the names above, with its
+type arguments substituted where it is parameterized and the <code>?</code> suffix where the value is nullable, or the
+name of a type defined by this document, or the name of a type defined by another specification, designated
+as stated in <strong>Type tables</strong>. No other notation appears in a type position.</p>
+</div>
 </div>
 <div class="sect3">
 <h4 id="_value_ownership"><a class="anchor" href="#_value_ownership"></a><a class="link" href="#_value_ownership">2.4.3. Value ownership</a></h4>
@@ -1394,11 +1395,15 @@ above.</p>
 </tr>
 <tr>
 <th class="tableblock halign-center valign-middle"><p class="tableblock">Extends</p></th>
-<td class="tableblock halign-left valign-middle"><p class="tableblock">The type extended by this type, when applicable.</p></td>
+<td class="tableblock halign-left valign-middle"><p class="tableblock">The type extended by this type, when applicable, designated as stated below.</p></td>
 </tr>
 <tr>
 <th class="tableblock halign-center valign-middle"><p class="tableblock">Implements</p></th>
-<td class="tableblock halign-left valign-middle"><p class="tableblock">The interface implemented by this type, when applicable.</p></td>
+<td class="tableblock halign-left valign-middle"><p class="tableblock">The interface implemented by this type, when applicable, designated as stated below.</p></td>
+</tr>
+<tr>
+<th class="tableblock halign-center valign-middle"><p class="tableblock">Errors</p></th>
+<td class="tableblock halign-left valign-middle"><p class="tableblock">The errors defined by this document that the operations the type inherits may raise, when applicable. The row states what the type adds to the rows of its supertypes; the union along the inheritance chain, together with the errors the inherited operations declare in the specification defining them, is exhaustive. The operations this document defines itself declare their own in their <strong>Errors</strong> row.</p></td>
 </tr>
 <tr>
 <th class="tableblock halign-center valign-middle"><p class="tableblock">Since</p></th>
@@ -1414,6 +1419,17 @@ above.</p>
 </tr>
 </tbody>
 </table>
+<div class="paragraph">
+<p>A type is identified, across the CNA Terminal APIs, by its namespace and its name taken together: the name
+alone is not unique, two specifications being free to define the same name in their own namespaces. The
+anchor of a type table is derived from the name alone, and is therefore unique within this document only.</p>
+</div>
+<div class="paragraph">
+<p>The <strong>Extends</strong> and <strong>Implements</strong> rows designate a type defined by this document by a cross-reference to its
+table, and a type defined by another specification by its namespace-qualified name, in code style, followed
+by the reference of that specification in parentheses. Everywhere else&#8201;&#8212;&#8201;in a type position, and in prose&#8201;&#8212;&#8201;a type of another specification is named by its own name followed by that same reference, the two together
+identifying it without ambiguity, a name being unique within the specification that defines it.</p>
+</div>
 <div class="paragraph">
 <p>The <strong>Purpose</strong> row states, in one or two sentences, the responsibility of the type and the way an instance is
 obtained. It is meant to be scanned, not read: any content that requires structure or depth&#8201;&#8212;&#8201;rules, lists,
@@ -4885,10 +4901,13 @@ the single-channel selection managers.</p>
 </tr>
 <tr>
 <th class="tableblock halign-center valign-middle"><p class="tableblock">Errors</p></th>
-<td class="tableblock halign-left valign-middle"><p class="tableblock">None. Any error raised by the handler is routed to <code>onReaderError</code>.</p></td>
+<td class="tableblock halign-left valign-middle"><p class="tableblock">None.</p></td>
 </tr>
 </tbody>
 </table>
+<div class="paragraph">
+<p>Any error raised by the handler is routed to <a href="#op_CardReaderEventHandler_onReaderError"><code>onReaderError</code></a>.</p>
+</div>
 </div>
 </div>
 <div class="sect3">
@@ -5732,10 +5751,39 @@ hexadecimal string or any other relevant representation.</p>
 <div class="sect2">
 <h3 id="sec_errors"><a class="anchor" href="#sec_errors"></a><a class="link" href="#sec_errors">5.6. Errors</a></h3>
 <div class="paragraph">
-<p>Every error defined below carries two properties: <code>message</code> (<code>String</code>), which describes the condition, and
-<code>cause</code> (<code>Any?</code>), the underlying error that triggered it, <code>null</code> when there is none. They are not
-restated for each error.</p>
+<p>The properties below are carried by the errors this section defines. They are not restated for each error,
+and the <strong>Since</strong> of such a property is the <strong>Since</strong> of the error that carries it.</p>
 </div>
+<table class="tableblock frame-all grid-all stretch">
+<colgroup>
+<col style="width: 12.5%;">
+<col style="width: 12.5%;">
+<col style="width: 25%;">
+<col style="width: 50%;">
+</colgroup>
+<thead>
+<tr>
+<th class="tableblock halign-center valign-middle">Name</th>
+<th class="tableblock halign-center valign-middle">Type</th>
+<th class="tableblock halign-left valign-middle">Carried by</th>
+<th class="tableblock halign-left valign-middle">Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td class="tableblock halign-center valign-middle"><p class="tableblock"><code>message</code></p></td>
+<td class="tableblock halign-center valign-middle"><p class="tableblock"><code>String</code></p></td>
+<td class="tableblock halign-left valign-middle"><p class="tableblock">Every error.</p></td>
+<td class="tableblock halign-left valign-middle"><p class="tableblock">Describes the condition that raised the error.</p></td>
+</tr>
+<tr>
+<td class="tableblock halign-center valign-middle"><p class="tableblock"><code>cause</code></p></td>
+<td class="tableblock halign-center valign-middle"><p class="tableblock"><code>Any?</code></p></td>
+<td class="tableblock halign-left valign-middle"><p class="tableblock">Every error.</p></td>
+<td class="tableblock halign-left valign-middle"><p class="tableblock">The underlying error that triggered this one; <code>null</code> when there is none.</p></td>
+</tr>
+</tbody>
+</table>
 <div class="sect3">
 <h4 id="type_CardCommunication"><a class="anchor" href="#type_CardCommunication"></a><a class="link" href="#type_CardCommunication">5.6.1. Card Communication</a></h4>
 <table class="tableblock frame-all grid-rows stretch">
