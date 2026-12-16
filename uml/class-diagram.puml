@@ -267,7 +267,12 @@ package "transaction" as transactionApi {
 }
 
 ' Errors
-exception "ReaderCommunication\nCardCommunication\nInvalidCardResponse" as errors <<error>> <<green>> {
+exception "<color:blue>TerminalApi" as TerminalApi <<error>> <<green>> {
+    +val message: String
+    +val cause: Any?
+}
+
+exception "ReaderCommunication\nCardCommunication\nInvalidCardResponse" as errors <<error>> <<green>> extends TerminalApi {
     +val message: String
     +val cause: Any?
 }

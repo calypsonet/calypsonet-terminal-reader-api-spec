@@ -2402,6 +2402,7 @@ and the *Since* of such a property is the *Since* of the error that carries it.
 | Name       | `CardCommunication`
 | Kind       | Error
 | Namespace  | `reader`
+| Extends    | <<type_TerminalApi,`TerminalApi`>>
 | Since      | 1.0
 | Purpose    | Indicates that the communication with the card has failed, typically because the card was removed from the reader before the exchange could complete.
 |===
@@ -2414,6 +2415,7 @@ and the *Since* of such a property is the *Since* of the error that carries it.
 | Name       | `InvalidCardResponse`
 | Kind       | Error
 | Namespace  | `reader`
+| Extends    | <<type_TerminalApi,`TerminalApi`>>
 | Since      | 2.1
 | Purpose
 | Indicates that a response received from the card was invalid -- typically when the returned status word does not
@@ -2429,8 +2431,26 @@ and the *Since* of such a property is the *Since* of the error that carries it.
 | Name       | `ReaderCommunication`
 | Kind       | Error
 | Namespace  | `reader`
+| Extends    | <<type_TerminalApi,`TerminalApi`>>
 | Since      | 1.0
 | Purpose    | Indicates that the communication with the reader has failed. The most likely cause is a physical disconnection of the reader, but other technical problems MAY also be at the origin of the failure.
+|===
+
+[[type_TerminalApi]]
+==== Terminal API
+
+[cols="^.^1h,.^5", grid=rows, frame=all]
+|===
+| Name       | `TerminalApi`
+| Kind       | Error
+| Namespace  | `reader`
+| Since      | 3.0
+| Purpose
+| Root of the errors that the public Terminal APIs report to a terminal application. It is never raised
+  directly: every error that a correct caller must handle extends it, whether defined by this document or by
+  an API that extends it. The errors of the internal and contract APIs do not extend it -- an implementation
+  reporting such a condition to the application reports it as an error of this hierarchy, carrying the
+  internal error as `cause`.
 |===
 
 // =============================================================================
