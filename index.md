@@ -11,7 +11,7 @@ versions:
     files:
       diagram:
         name: "261028-SP-CNATerminalAPI-Reader_v3.0.0-SNAPSHOT-class-diagram.svg"
-        size: "129 kB"
+        size: "131 kB"
       html:
         name: "261028-SP-CNATerminalAPI-Reader_v3.0.0-SNAPSHOT.html"
         size: "1.7 MB"
