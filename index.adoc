@@ -101,7 +101,7 @@ include::assets/layout/_colophon.adoc[]
 This document is the official technical specification of the **{doc-name}** standardized
 by the **{organization}** (CNA).
 It defines, in a language-agnostic way (using a notation inspired by the Kotlin language), the interfaces,
-classes, enumerations, errors, structural relationships and behavioural requirements that any conforming
+classes, enumerations, errors, structural relationships and behavioral requirements that any conforming
 implementation of the {doc-name} MUST satisfy.
 
 The {doc-name} is part of the broader CNA *Terminal API* family and acts as the contract through which
@@ -214,11 +214,14 @@ order to avoid ambiguity.
 
 === Document Conventions
 
+This document, including its diagrams, is written in American English.
+
 ==== Naming
 
 Type names follow `UpperCamelCase`; operation, parameter and enumeration-member names follow `lowerCamelCase`
 except for enumeration values which use `UPPER_SNAKE_CASE`. Names defined by this specification are reproduced
-as-is in the UML class diagram (<<sec_class_diagram>>).
+as-is in the UML class diagram (<<sec_class_diagram>>). An acronym is written as an ordinary word, capitalized
+on its first letter only.
 
 A name denoting a Boolean states a predicate, never a noun: `is...` for a state or a quality of the subject,
 `has...` for the presence of something, and `should...` for an instruction given to the implementation.
@@ -230,6 +233,12 @@ the present context.
 An accessor names what it gives, and never carries a `get` prefix: a parameterless one is a property, and a
 parameterized one is an operation whose name states what it returns. An operation that is not an accessor
 names its act.
+
+An error names the condition it reports, never the act that produced it, and carries no category word: neither
+`Error`, nor `Failure`, nor `Exception`. The condition may be stated as a defect, as the thing that gave way,
+or as a predicate on its subject; a language binding appends the suffix that language expects. An error that a
+terminal application never handles carries the `Internal` prefix; where it reports the same condition as an
+error of a public API, the rest of its name is that error's name.
 
 An SPI type of a public API carries no `Spi` suffix: its namespace and its name already state the role. The
 suffix is reserved for the internal and contract APIs, where it distinguishes the side one implements from
