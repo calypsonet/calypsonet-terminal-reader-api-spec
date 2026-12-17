@@ -628,7 +628,6 @@ include::uml/card-selection-modes.puml[{doc-name} card selection modes activity 
 The runtime execution of the asynchronous mode -- the reader states and transitions -- is detailed in
 <<sec_observation_lifecycle,Reader observation lifecycle>>.
 
-[[sec_observation_lifecycle]]
 [[sec_smartcard_lifecycle]]
 === SmartCard lifecycle
 
@@ -647,6 +646,7 @@ Until then, the reader holds the references to the `SmartCard` instances produce
 selection. Once a smart card has been deactivated, any further attempt to use it is detected prior to any actual
 exchange with the card.
 
+[[sec_observation_lifecycle]]
 === Reader observation lifecycle
 
 An <<type_ObservableCardReader,`ObservableCardReader`>> tracks card insertion and removal through an internal state
