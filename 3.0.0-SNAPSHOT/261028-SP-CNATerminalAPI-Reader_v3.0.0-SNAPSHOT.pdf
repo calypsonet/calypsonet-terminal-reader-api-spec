@@ -22,7 +22,7 @@ endobj
 3 0 obj
 << /Type /Pages
 /Count 49
-/Kids [7 0 R 13 0 R 24 0 R 27 0 R 29 0 R 31 0 R 40 0 R 53 0 R 60 0 R 65 0 R 69 0 R 78 0 R 101 0 R 106 0 R 108 0 R 114 0 R 133 0 R 152 0 R 157 0 R 169 0 R 177 0 R 180 0 R 191 0 R 208 0 R 227 0 R 246 0 R 257 0 R 270 0 R 283 0 R 306 0 R 319 0 R 332 0 R 350 0 R 364 0 R 382 0 R 398 0 R 414 0 R 429 0 R 448 0 R 460 0 R 469 0 R 483 0 R 495 0 R 509 0 R 515 0 R 521 0 R 530 0 R 552 0 R 564 0 R]
+/Kids [7 0 R 13 0 R 24 0 R 27 0 R 29 0 R 31 0 R 40 0 R 53 0 R 60 0 R 65 0 R 69 0 R 78 0 R 101 0 R 106 0 R 108 0 R 114 0 R 133 0 R 152 0 R 157 0 R 169 0 R 177 0 R 180 0 R 191 0 R 208 0 R 227 0 R 246 0 R 257 0 R 270 0 R 283 0 R 305 0 R 319 0 R 332 0 R 350 0 R 364 0 R 382 0 R 398 0 R 414 0 R 429 0 R 448 0 R 460 0 R 469 0 R 483 0 R 495 0 R 509 0 R 516 0 R 521 0 R 530 0 R 552 0 R 564 0 R]
 >>
 endobj
 4 0 obj
@@ -2929,7 +2929,7 @@ endobj
 >>
 endobj
 16 0 obj
-<< /Kids [81 0 R 244 0 R 82 0 R 301 0 R 369 0 R 440 0 R 138 0 R 225 0 R 380 0 R 517 0 R]
+<< /Kids [81 0 R 244 0 R 82 0 R 307 0 R 372 0 R 446 0 R 138 0 R 218 0 R 376 0 R 513 0 R]
 >>
 endobj
 17 0 obj
@@ -27263,8 +27263,8 @@ endobj
 >>
 endobj
 82 0 obj
-<< /Limits [(_operation_tables) (_value_ownership)]
-/Names [(_operation_tables) 67 0 R (_presentation_order) 70 0 R (_property_tables) 66 0 R (_purpose) 42 0 R (_reader_observation_lifecycle) 143 0 R (_references_and_resources) 79 0 R (_revision_list) 36 0 R (_scope) 45 0 R (_spi_interfaces) 452 0 R (_type_tables) 63 0 R (_value_ownership) 62 0 R]
+<< /Limits [(_operation_tables) (op_CardReaderRegistry_findReader)]
+/Names [(_operation_tables) 67 0 R (_presentation_order) 70 0 R (_property_tables) 66 0 R (_purpose) 42 0 R (_references_and_resources) 79 0 R (_revision_list) 36 0 R (_scope) 45 0 R (_spi_interfaces) 452 0 R (_type_tables) 63 0 R (_value_ownership) 62 0 R (annex_applicability_contexts) 533 0 R (annex_detection) 543 0 R (annex_external_requirements) 531 0 R (annex_removal_notification) 560 0 R (annex_removal_polling_command) 567 0 R (annex_removal_procedure_control) 561 0 R (op_CardReaderEventHandler_onReaderError) 458 0 R (op_CardReaderEventHandler_onReaderEvent) 461 0 R (op_CardReaderRegistry_findReader) 268 0 R]
 >>
 endobj
 83 0 obj
@@ -69061,7 +69061,7 @@ endobj
 /Stamp4 913 0 R
 >>
 >>
-/Annots [209 0 R 210 0 R 211 0 R 212 0 R 213 0 R 214 0 R 215 0 R 216 0 R 218 0 R 219 0 R 220 0 R 221 0 R 222 0 R 223 0 R]
+/Annots [209 0 R 210 0 R 211 0 R 212 0 R 213 0 R 214 0 R 215 0 R 216 0 R 219 0 R 220 0 R 221 0 R 222 0 R 223 0 R 224 0 R]
 >>
 endobj
 209 0 obj
@@ -69132,6 +69132,11 @@ endobj
 [208 0 R /XYZ 0 404.026 null]
 endobj
 218 0 obj
+<< /Limits [(sec_errors) (type_CardReaderRegistry)]
+/Names [(sec_errors) 519 0 R (sec_observation_lifecycle) 143 0 R (sec_power_and_field) 161 0 R (sec_smartcard_lifecycle) 137 0 R (sec_specification) 181 0 R (toc) 25 0 R (type_BasicCardSelectionExtension) 453 0 R (type_BasicCardSelector) 185 0 R (type_CardCommunication) 522 0 R (type_CardDetectionSettings) 189 0 R (type_CardPresenceNotificationPolicy) 506 0 R (type_CardReader) 247 0 R (type_CardReaderEvent) 197 0 R (type_CardReaderEventHandler) 455 0 R (type_CardReaderEventType) 510 0 R (type_CardReaderRegistry) 263 0 R]
+>>
+endobj
+219 0 obj
 << /Border [0 0 0]
 /Dest (type_MultichannelCardSelectionManager)
 /Subtype /Link
@@ -69139,7 +69144,7 @@ endobj
 /Type /Annot
 >>
 endobj
-219 0 obj
+220 0 obj
 << /Border [0 0 0]
 /Dest (prop_IsoSmartCard_isBasicChannel)
 /Subtype /Link
@@ -69147,7 +69152,7 @@ endobj
 /Type /Annot
 >>
 endobj
-220 0 obj
+221 0 obj
 << /Border [0 0 0]
 /Dest (ref_cna_trd)
 /Subtype /Link
@@ -69155,7 +69160,7 @@ endobj
 /Type /Annot
 >>
 endobj
-221 0 obj
+222 0 obj
 << /Border [0 0 0]
 /Dest (ref_cna_trd)
 /Subtype /Link
@@ -69163,7 +69168,7 @@ endobj
 /Type /Annot
 >>
 endobj
-222 0 obj
+223 0 obj
 << /Border [0 0 0]
 /Dest (ref_cna_trd)
 /Subtype /Link
@@ -69171,7 +69176,7 @@ endobj
 /Type /Annot
 >>
 endobj
-223 0 obj
+224 0 obj
 << /Border [0 0 0]
 /Dest (type_SmartCard)
 /Subtype /Link
@@ -69179,13 +69184,8 @@ endobj
 /Type /Annot
 >>
 endobj
-224 0 obj
-[208 0 R /XYZ 0 103.56171 null]
-endobj
 225 0 obj
-<< /Limits [(sec_errors) (type_CardSelectionManager)]
-/Names [(sec_errors) 519 0 R (sec_power_and_field) 161 0 R (sec_smartcard_lifecycle) 137 0 R (sec_specification) 181 0 R (toc) 25 0 R (type_BasicCardSelectionExtension) 453 0 R (type_BasicCardSelector) 185 0 R (type_CardCommunication) 522 0 R (type_CardDetectionSettings) 189 0 R (type_CardPresenceNotificationPolicy) 506 0 R (type_CardReader) 247 0 R (type_CardReaderEvent) 197 0 R (type_CardReaderEventHandler) 455 0 R (type_CardReaderEventType) 510 0 R (type_CardReaderRegistry) 263 0 R (type_CardSelectionManager) 276 0 R]
->>
+[208 0 R /XYZ 0 103.56171 null]
 endobj
 226 0 obj
 << /Length 67522
@@ -86025,7 +86025,7 @@ endobj
 /Stamp3 912 0 R
 >>
 >>
-/Annots [284 0 R 285 0 R 286 0 R 287 0 R 288 0 R 289 0 R 290 0 R 291 0 R 292 0 R 293 0 R 294 0 R 295 0 R 296 0 R 297 0 R 299 0 R 302 0 R 303 0 R 304 0 R]
+/Annots [284 0 R 285 0 R 286 0 R 287 0 R 288 0 R 289 0 R 290 0 R 291 0 R 292 0 R 293 0 R 294 0 R 295 0 R 296 0 R 297 0 R 299 0 R 301 0 R 302 0 R 303 0 R]
 >>
 endobj
 284 0 obj
@@ -86155,11 +86155,6 @@ endobj
 [283 0 R /XYZ 0 323.55636 null]
 endobj
 301 0 obj
-<< /Limits [(annex_applicability_contexts) (op_MultichannelCardSelectionManager_processCardSelectionScenario)]
-/Names [(annex_applicability_contexts) 533 0 R (annex_detection) 543 0 R (annex_external_requirements) 531 0 R (annex_removal_notification) 560 0 R (annex_removal_polling_command) 567 0 R (annex_removal_procedure_control) 561 0 R (op_CardReaderEventHandler_onReaderError) 458 0 R (op_CardReaderEventHandler_onReaderEvent) 461 0 R (op_CardReaderRegistry_findReader) 268 0 R (op_CardReaderRegistry_reader) 273 0 R (op_CardReader_endCardProcessing) 250 0 R (op_CardReader_isCardPresent) 258 0 R (op_CardSelectionManager_exportCardSelectionScenario) 298 0 R (op_CardSelectionManager_exportProcessedCardSelectionScenario) 300 0 R (op_CardSelectionManager_importCardSelectionScenario) 307 0 R (op_CardSelectionManager_prepareIsoSelectionCase) 309 0 R (op_CardTransactionManager_processCommands) 466 0 R (op_IsoCardTransactionManager_asMultichannelCardTransactionManager) 478 0 R (op_MultichannelCardSelectionManager_importProcessedCardSelectionScenario) 326 0 R (op_MultichannelCardSelectionManager_processCardSelectionScenario) 330 0 R]
->>
-endobj
-302 0 obj
 << /Border [0 0 0]
 /Dest (op_SingleCardSelectionManager_importProcessedCardSelectionScenario)
 /Subtype /Link
@@ -86167,7 +86162,7 @@ endobj
 /Type /Annot
 >>
 endobj
-303 0 obj
+302 0 obj
 << /Border [0 0 0]
 /Dest (op_SequentialCardSelectionManager_importProcessedCardSelectionScenario)
 /Subtype /Link
@@ -86175,7 +86170,7 @@ endobj
 /Type /Annot
 >>
 endobj
-304 0 obj
+303 0 obj
 << /Border [0 0 0]
 /Dest (op_MultichannelCardSelectionManager_importProcessedCardSelectionScenario)
 /Subtype /Link
@@ -86183,7 +86178,7 @@ endobj
 /Type /Annot
 >>
 endobj
-305 0 obj
+304 0 obj
 << /Length 50742
 >>
 stream
@@ -89181,7 +89176,7 @@ Q
 
 endstream
 endobj
-306 0 obj
+305 0 obj
 << /Type /Page
 /Parent 3 0 R
 /MediaBox [0 0 595.28 841.89]
@@ -89189,7 +89184,7 @@ endobj
 /BleedBox [0 0 595.28 841.89]
 /TrimBox [0 0 595.28 841.89]
 /ArtBox [0 0 595.28 841.89]
-/Contents 305 0 R
+/Contents 304 0 R
 /Resources << /ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
 /Font << /F2.0 8 0 R
 /F4.0 20 0 R
@@ -89207,8 +89202,13 @@ endobj
 /Annots [308 0 R 310 0 R 311 0 R 312 0 R 313 0 R 314 0 R 316 0 R 317 0 R]
 >>
 endobj
+306 0 obj
+[305 0 R /XYZ 0 841.89 null]
+endobj
 307 0 obj
-[306 0 R /XYZ 0 841.89 null]
+<< /Limits [(op_CardReaderRegistry_reader) (op_ObservableCardReader_clearScheduledCardSelectionScenario)]
+/Names [(op_CardReaderRegistry_reader) 273 0 R (op_CardReader_endCardProcessing) 250 0 R (op_CardReader_isCardPresent) 258 0 R (op_CardSelectionManager_exportCardSelectionScenario) 298 0 R (op_CardSelectionManager_exportProcessedCardSelectionScenario) 300 0 R (op_CardSelectionManager_importCardSelectionScenario) 306 0 R (op_CardSelectionManager_prepareIsoSelectionCase) 309 0 R (op_CardTransactionManager_processCommands) 466 0 R (op_IsoCardTransactionManager_asMultichannelCardTransactionManager) 478 0 R (op_MultichannelCardSelectionManager_importProcessedCardSelectionScenario) 326 0 R (op_MultichannelCardSelectionManager_processCardSelectionScenario) 330 0 R (op_MultichannelCardTransactionManager_closeChannel) 490 0 R (op_MultichannelCardTransactionManager_processCommandsAndCloseChannel) 493 0 R (op_ObservableCardReader_clearScheduledCardSelectionScenario) 344 0 R]
+>>
 endobj
 308 0 obj
 << /Border [0 0 0]
@@ -89219,7 +89219,7 @@ endobj
 >>
 endobj
 309 0 obj
-[306 0 R /XYZ 0 572.49393 null]
+[305 0 R /XYZ 0 572.49393 null]
 endobj
 310 0 obj
 << /Border [0 0 0]
@@ -89262,7 +89262,7 @@ endobj
 >>
 endobj
 315 0 obj
-[306 0 R /XYZ 0 242.76643 null]
+[305 0 R /XYZ 0 242.76643 null]
 endobj
 316 0 obj
 << /Border [0 0 0]
@@ -100619,7 +100619,7 @@ endobj
 /Stamp4 913 0 R
 >>
 >>
-/Annots [366 0 R 367 0 R 370 0 R 371 0 R 373 0 R 374 0 R 376 0 R 377 0 R 378 0 R]
+/Annots [366 0 R 367 0 R 369 0 R 370 0 R 373 0 R 374 0 R 377 0 R 378 0 R 379 0 R]
 >>
 endobj
 365 0 obj
@@ -100645,11 +100645,6 @@ endobj
 [364 0 R /XYZ 0 619.9945 null]
 endobj
 369 0 obj
-<< /Limits [(op_MultichannelCardTransactionManager_closeChannel) (op_SequentialCardSelectionManager_processCardSelectionScenario)]
-/Names [(op_MultichannelCardTransactionManager_closeChannel) 490 0 R (op_MultichannelCardTransactionManager_processCommandsAndCloseChannel) 493 0 R (op_ObservableCardReader_clearScheduledCardSelectionScenario) 344 0 R (op_ObservableCardReader_startCardDetection) 348 0 R (op_ObservableCardReader_stopCardDetection) 357 0 R (op_ReaderApiFactory_createMultichannelCardSelectionManager) 365 0 R (op_ReaderApiFactory_createSequentialCardSelectionManager) 368 0 R (op_ReaderApiFactory_createSingleCardSelectionManager) 372 0 R (op_SequentialCardSelectionManager_importProcessedCardSelectionScenario) 388 0 R (op_SequentialCardSelectionManager_parseScheduledCardSelectionsResponse) 392 0 R (op_SequentialCardSelectionManager_prepareBasicSelectionCase) 399 0 R (op_SequentialCardSelectionManager_processCardSelectionScenario) 405 0 R]
->>
-endobj
-370 0 obj
 << /Border [0 0 0]
 /Dest (type_SequentialCardSelectionManager)
 /Subtype /Link
@@ -100657,7 +100652,7 @@ endobj
 /Type /Annot
 >>
 endobj
-371 0 obj
+370 0 obj
 << /Border [0 0 0]
 /Dest (type_SequentialCardSelectionManager)
 /Subtype /Link
@@ -100665,8 +100660,13 @@ endobj
 /Type /Annot
 >>
 endobj
-372 0 obj
+371 0 obj
 [364 0 R /XYZ 0 465.299 null]
+endobj
+372 0 obj
+<< /Limits [(op_ObservableCardReader_startCardDetection) (op_SequentialCardSelectionManager_scheduleCardSelectionScenario)]
+/Names [(op_ObservableCardReader_startCardDetection) 348 0 R (op_ObservableCardReader_stopCardDetection) 357 0 R (op_ReaderApiFactory_createMultichannelCardSelectionManager) 365 0 R (op_ReaderApiFactory_createSequentialCardSelectionManager) 368 0 R (op_ReaderApiFactory_createSingleCardSelectionManager) 371 0 R (op_SequentialCardSelectionManager_importProcessedCardSelectionScenario) 388 0 R (op_SequentialCardSelectionManager_parseScheduledCardSelectionsResponse) 392 0 R (op_SequentialCardSelectionManager_prepareBasicSelectionCase) 399 0 R (op_SequentialCardSelectionManager_processCardSelectionScenario) 405 0 R (op_SequentialCardSelectionManager_scheduleCardSelectionScenario) 411 0 R]
+>>
 endobj
 373 0 obj
 << /Border [0 0 0]
@@ -100688,6 +100688,11 @@ endobj
 [364 0 R /XYZ 0 310.6035 null]
 endobj
 376 0 obj
+<< /Limits [(type_CardSelectionManager) (type_MultichannelCardSelectionManager)]
+/Names [(type_CardSelectionManager) 276 0 R (type_CardSelector) 315 0 R (type_CardTransactionManager) 464 0 R (type_ChannelSelectionPolicy) 511 0 R (type_DetectionMode) 512 0 R (type_FileControlInformation) 517 0 R (type_FileOccurrence) 518 0 R (type_InvalidCardResponse) 524 0 R (type_IsoCardSelectionExtension) 473 0 R (type_IsoCardSelector) 206 0 R (type_IsoCardTransactionManager) 476 0 R (type_IsoSmartCard) 481 0 R (type_MultichannelCardSelectionManager) 320 0 R]
+>>
+endobj
+377 0 obj
 << /Border [0 0 0]
 /Dest (type_CardReaderEvent)
 /Subtype /Link
@@ -100695,7 +100700,7 @@ endobj
 /Type /Annot
 >>
 endobj
-377 0 obj
+378 0 obj
 << /Border [0 0 0]
 /Dest (type_SingleCardSelectionManager)
 /Subtype /Link
@@ -100703,7 +100708,7 @@ endobj
 /Type /Annot
 >>
 endobj
-378 0 obj
+379 0 obj
 << /Border [0 0 0]
 /Dest (type_SequentialCardSelectionManager)
 /Subtype /Link
@@ -100711,13 +100716,8 @@ endobj
 /Type /Annot
 >>
 endobj
-379 0 obj
-[364 0 R /XYZ 0 105.6855 null]
-endobj
 380 0 obj
-<< /Limits [(type_CardSelector) (type_MultichannelCardSelectionManager)]
-/Names [(type_CardSelector) 315 0 R (type_CardTransactionManager) 464 0 R (type_ChannelSelectionPolicy) 511 0 R (type_DetectionMode) 512 0 R (type_FileControlInformation) 516 0 R (type_FileOccurrence) 518 0 R (type_InvalidCardResponse) 524 0 R (type_IsoCardSelectionExtension) 473 0 R (type_IsoCardSelector) 206 0 R (type_IsoCardTransactionManager) 476 0 R (type_IsoSmartCard) 481 0 R (type_MultichannelCardSelectionManager) 320 0 R]
->>
+[364 0 R /XYZ 0 105.6855 null]
 endobj
 381 0 obj
 << /Length 51341
@@ -112938,7 +112938,7 @@ endobj
 /Stamp4 913 0 R
 >>
 >>
-/Annots [430 0 R 431 0 R 432 0 R 434 0 R 435 0 R 436 0 R 437 0 R 438 0 R 441 0 R 442 0 R 443 0 R 444 0 R 445 0 R]
+/Annots [430 0 R 431 0 R 432 0 R 434 0 R 435 0 R 436 0 R 437 0 R 438 0 R 440 0 R 441 0 R 442 0 R 443 0 R 444 0 R]
 >>
 endobj
 430 0 obj
@@ -113012,11 +113012,6 @@ endobj
 [429 0 R /XYZ 0 336.36936 null]
 endobj
 440 0 obj
-<< /Limits [(op_SequentialCardSelectionManager_scheduleCardSelectionScenario) (ref_cna_trd)]
-/Names [(op_SequentialCardSelectionManager_scheduleCardSelectionScenario) 411 0 R (op_SingleCardSelectionManager_importProcessedCardSelectionScenario) 422 0 R (op_SingleCardSelectionManager_parseScheduledCardSelectionsResponse) 426 0 R (op_SingleCardSelectionManager_prepareBasicSelectionCase) 433 0 R (op_SingleCardSelectionManager_processCardSelectionScenario) 439 0 R (op_SingleCardSelectionManager_scheduleCardSelectionScenario) 446 0 R (prop_CardReaderRegistry_readerNames) 265 0 R (prop_CardReaderRegistry_readers) 266 0 R (prop_CardReader_isContactless) 249 0 R (prop_CardReader_name) 248 0 R (prop_IsoSmartCard_isBasicChannel) 486 0 R (prop_IsoSmartCard_selectApplicationResponse) 485 0 R (prop_ReaderApiFactory_cardReaderRegistry) 361 0 R (prop_SmartCard_isActive) 501 0 R (prop_SmartCard_powerOnData) 500 0 R (ref_cna_trd) 83 0 R]
->>
-endobj
-441 0 obj
 << /Border [0 0 0]
 /Dest (type_CardReader)
 /Subtype /Link
@@ -113024,7 +113019,7 @@ endobj
 /Type /Annot
 >>
 endobj
-442 0 obj
+441 0 obj
 << /Border [0 0 0]
 /Dest (type_SingleCardSelectionResult)
 /Subtype /Link
@@ -113032,7 +113027,7 @@ endobj
 /Type /Annot
 >>
 endobj
-443 0 obj
+442 0 obj
 << /Border [0 0 0]
 /Dest (type_ReaderCommunication)
 /Subtype /Link
@@ -113040,7 +113035,7 @@ endobj
 /Type /Annot
 >>
 endobj
-444 0 obj
+443 0 obj
 << /Border [0 0 0]
 /Dest (type_CardCommunication)
 /Subtype /Link
@@ -113048,7 +113043,7 @@ endobj
 /Type /Annot
 >>
 endobj
-445 0 obj
+444 0 obj
 << /Border [0 0 0]
 /Dest (type_InvalidCardResponse)
 /Subtype /Link
@@ -113056,8 +113051,13 @@ endobj
 /Type /Annot
 >>
 endobj
-446 0 obj
+445 0 obj
 [429 0 R /XYZ 0 105.45671 null]
+endobj
+446 0 obj
+<< /Limits [(op_SingleCardSelectionManager_importProcessedCardSelectionScenario) (ref_cna_trd)]
+/Names [(op_SingleCardSelectionManager_importProcessedCardSelectionScenario) 422 0 R (op_SingleCardSelectionManager_parseScheduledCardSelectionsResponse) 426 0 R (op_SingleCardSelectionManager_prepareBasicSelectionCase) 433 0 R (op_SingleCardSelectionManager_processCardSelectionScenario) 439 0 R (op_SingleCardSelectionManager_scheduleCardSelectionScenario) 445 0 R (prop_CardReaderRegistry_readerNames) 265 0 R (prop_CardReaderRegistry_readers) 266 0 R (prop_CardReader_isContactless) 249 0 R (prop_CardReader_name) 248 0 R (prop_IsoSmartCard_isBasicChannel) 486 0 R (prop_IsoSmartCard_selectApplicationResponse) 485 0 R (prop_ReaderApiFactory_cardReaderRegistry) 361 0 R (prop_SmartCard_isActive) 501 0 R (prop_SmartCard_powerOnData) 500 0 R (ref_cna_trd) 83 0 R]
+>>
 endobj
 447 0 obj
 << /Length 43308
@@ -130286,7 +130286,7 @@ endobj
 /Stamp4 913 0 R
 >>
 >>
-/Annots [513 0 R]
+/Annots [514 0 R]
 >>
 endobj
 510 0 obj
@@ -130299,6 +130299,11 @@ endobj
 [509 0 R /XYZ 0 241.74457 null]
 endobj
 513 0 obj
+<< /Limits [(type_MultichannelCardSelectionResult) (type_TerminalApi)]
+/Names [(type_MultichannelCardSelectionResult) 217 0 R (type_MultichannelCardTransactionManager) 487 0 R (type_ObservableCardReader) 339 0 R (type_ReaderApiFactory) 360 0 R (type_ReaderApiProperties) 183 0 R (type_ReaderCommunication) 526 0 R (type_ScheduledCardSelectionsResponse) 375 0 R (type_SequentialCardSelectionManager) 380 0 R (type_SequentialCardSelectionResult) 225 0 R (type_SingleCardSelectionManager) 417 0 R (type_SingleCardSelectionResult) 236 0 R (type_SmartCard) 499 0 R (type_TerminalApi) 528 0 R]
+>>
+endobj
+514 0 obj
 << /Border [0 0 0]
 /Dest (sec_observation_lifecycle)
 /Subtype /Link
@@ -130306,7 +130311,7 @@ endobj
 /Type /Annot
 >>
 endobj
-514 0 obj
+515 0 obj
 << /Length 61161
 >>
 stream
@@ -134048,7 +134053,7 @@ Q
 
 endstream
 endobj
-515 0 obj
+516 0 obj
 << /Type /Page
 /Parent 3 0 R
 /MediaBox [0 0 595.28 841.89]
@@ -134056,7 +134061,7 @@ endobj
 /BleedBox [0 0 595.28 841.89]
 /TrimBox [0 0 595.28 841.89]
 /ArtBox [0 0 595.28 841.89]
-/Contents 514 0 R
+/Contents 515 0 R
 /Resources << /ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
 /Font << /F4.0 20 0 R
 /F6.0 37 0 R
@@ -134070,19 +134075,14 @@ endobj
 >>
 >>
 endobj
-516 0 obj
-[515 0 R /XYZ 0 683.79971 null]
-endobj
 517 0 obj
-<< /Limits [(type_MultichannelCardSelectionResult) (type_TerminalApi)]
-/Names [(type_MultichannelCardSelectionResult) 217 0 R (type_MultichannelCardTransactionManager) 487 0 R (type_ObservableCardReader) 339 0 R (type_ReaderApiFactory) 360 0 R (type_ReaderApiProperties) 183 0 R (type_ReaderCommunication) 526 0 R (type_ScheduledCardSelectionsResponse) 375 0 R (type_SequentialCardSelectionManager) 379 0 R (type_SequentialCardSelectionResult) 224 0 R (type_SingleCardSelectionManager) 417 0 R (type_SingleCardSelectionResult) 236 0 R (type_SmartCard) 499 0 R (type_TerminalApi) 528 0 R]
->>
+[516 0 R /XYZ 0 683.79971 null]
 endobj
 518 0 obj
-[515 0 R /XYZ 0 443.66129 null]
+[516 0 R /XYZ 0 443.66129 null]
 endobj
 519 0 obj
-[515 0 R /XYZ 0 214.41771 null]
+[516 0 R /XYZ 0 214.41771 null]
 endobj
 520 0 obj
 << /Length 44790
@@ -144293,7 +144293,7 @@ endobj
 endobj
 625 0 obj
 << /Border [0 0 0]
-/Dest (_reader_observation_lifecycle)
+/Dest (sec_observation_lifecycle)
 /Subtype /Link
 /Rect [60.24 311.513 204.33 322.484]
 /Type /Annot
@@ -144301,7 +144301,7 @@ endobj
 endobj
 626 0 obj
 << /Border [0 0 0]
-/Dest (_reader_observation_lifecycle)
+/Dest (sec_observation_lifecycle)
 /Subtype /Link
 /Rect [538.49 311.513 547.04 322.484]
 /Type /Annot
@@ -146136,7 +146136,7 @@ endobj
 /Count 0
 /Next 849 0 R
 /Prev 847 0 R
-/Dest [306 0 R /XYZ 0 841.89 null]
+/Dest [305 0 R /XYZ 0 841.89 null]
 >>
 endobj
 849 0 obj
@@ -146144,7 +146144,7 @@ endobj
 /Parent 845 0 R
 /Count 0
 /Prev 848 0 R
-/Dest [306 0 R /XYZ 0 572.49393 null]
+/Dest [305 0 R /XYZ 0 572.49393 null]
 >>
 endobj
 850 0 obj
@@ -146153,7 +146153,7 @@ endobj
 /Count 0
 /Next 851 0 R
 /Prev 845 0 R
-/Dest [306 0 R /XYZ 0 242.76643 null]
+/Dest [305 0 R /XYZ 0 242.76643 null]
 >>
 endobj
 851 0 obj
@@ -146558,7 +146558,7 @@ endobj
 /Count 0
 /Next 896 0 R
 /Prev 894 0 R
-/Dest [515 0 R /XYZ 0 683.79971 null]
+/Dest [516 0 R /XYZ 0 683.79971 null]
 >>
 endobj
 896 0 obj
@@ -146566,7 +146566,7 @@ endobj
 /Parent 890 0 R
 /Count 0
 /Prev 895 0 R
-/Dest [515 0 R /XYZ 0 443.66129 null]
+/Dest [516 0 R /XYZ 0 443.66129 null]
 >>
 endobj
 897 0 obj
@@ -146576,7 +146576,7 @@ endobj
 /First 898 0 R
 /Last 901 0 R
 /Prev 890 0 R
-/Dest [515 0 R /XYZ 0 214.41771 null]
+/Dest [516 0 R /XYZ 0 214.41771 null]
 >>
 endobj
 898 0 obj
@@ -147480,882 +147480,882 @@ xref
 0000527130 00000 n 
 0000527177 00000 n 
 0000527506 00000 n 
-0000527875 00000 n 
-0000527926 00000 n 
-0000528131 00000 n 
-0000528178 00000 n 
-0000528230 00000 n 
-0000528413 00000 n 
-0000528465 00000 n 
-0000528647 00000 n 
-0000528699 00000 n 
-0000528863 00000 n 
-0000528915 00000 n 
-0000529079 00000 n 
-0000529131 00000 n 
-0000529181 00000 n 
-0000529228 00000 n 
-0000529399 00000 n 
-0000529585 00000 n 
-0000529776 00000 n 
-0000582592 00000 n 
-0000583005 00000 n 
-0000583051 00000 n 
-0000583098 00000 n 
-0000583147 00000 n 
-0000609104 00000 n 
-0000609491 00000 n 
-0000646584 00000 n 
-0000646998 00000 n 
-0000647044 00000 n 
-0000647091 00000 n 
-0000647190 00000 n 
-0000647239 00000 n 
-0000691229 00000 n 
-0000691785 00000 n 
-0000691834 00000 n 
-0000691978 00000 n 
-0000692125 00000 n 
-0000692282 00000 n 
-0000692438 00000 n 
-0000692487 00000 n 
-0000692629 00000 n 
-0000692768 00000 n 
-0000692922 00000 n 
-0000693080 00000 n 
-0000693229 00000 n 
-0000693376 00000 n 
-0000693524 00000 n 
-0000693681 00000 n 
-0000693825 00000 n 
-0000693963 00000 n 
-0000694115 00000 n 
-0000745031 00000 n 
-0000745599 00000 n 
-0000745703 00000 n 
-0000745846 00000 n 
-0000745989 00000 n 
-0000746038 00000 n 
-0000746367 00000 n 
-0000746502 00000 n 
-0000746649 00000 n 
-0000746812 00000 n 
-0000746961 00000 n 
-0000747009 00000 n 
-0000747157 00000 n 
-0000747323 00000 n 
-0000747482 00000 n 
-0000747636 00000 n 
-0000747780 00000 n 
-0000747912 00000 n 
-0000748064 00000 n 
-0000792355 00000 n 
-0000792843 00000 n 
-0000793005 00000 n 
-0000793164 00000 n 
-0000793315 00000 n 
-0000841798 00000 n 
-0000842293 00000 n 
-0000842431 00000 n 
-0000842591 00000 n 
-0000842738 00000 n 
-0000842787 00000 n 
-0000842931 00000 n 
-0000843090 00000 n 
-0000843238 00000 n 
-0000843396 00000 n 
-0000843539 00000 n 
-0000843696 00000 n 
-0000887322 00000 n 
-0000887785 00000 n 
-0000887943 00000 n 
-0000888101 00000 n 
-0000888249 00000 n 
-0000888397 00000 n 
-0000888545 00000 n 
-0000888594 00000 n 
-0001064128 00000 n 
-0001064545 00000 n 
-0001064652 00000 n 
-0001117611 00000 n 
-0001118045 00000 n 
-0001118091 00000 n 
-0001118138 00000 n 
-0001118184 00000 n 
-0001118233 00000 n 
-0001118282 00000 n 
-0001118419 00000 n 
-0001118554 00000 n 
-0001118689 00000 n 
-0001118738 00000 n 
-0001185944 00000 n 
-0001186471 00000 n 
-0001186613 00000 n 
-0001186755 00000 n 
-0001186921 00000 n 
-0001187056 00000 n 
-0001187191 00000 n 
-0001187240 00000 n 
-0001187379 00000 n 
-0001187522 00000 n 
-0001187670 00000 n 
-0001187818 00000 n 
-0001187978 00000 n 
-0001188136 00000 n 
-0001188296 00000 n 
-0001188456 00000 n 
-0001188505 00000 n 
-0001257574 00000 n 
-0001258109 00000 n 
-0001258246 00000 n 
-0001258381 00000 n 
-0001258516 00000 n 
-0001258659 00000 n 
-0001258800 00000 n 
-0001258951 00000 n 
-0001259102 00000 n 
-0001259253 00000 n 
-0001259300 00000 n 
-0001259457 00000 n 
-0001259606 00000 n 
-0001259739 00000 n 
-0001259874 00000 n 
-0001260009 00000 n 
-0001260147 00000 n 
-0001260196 00000 n 
-0001260797 00000 n 
-0001328374 00000 n 
-0001328909 00000 n 
-0001329062 00000 n 
-0001329209 00000 n 
-0001329356 00000 n 
-0001329501 00000 n 
-0001329636 00000 n 
-0001329771 00000 n 
-0001329906 00000 n 
-0001330044 00000 n 
-0001330093 00000 n 
-0001330244 00000 n 
-0001330379 00000 n 
-0001330514 00000 n 
-0001330649 00000 n 
-0001330787 00000 n 
-0001330925 00000 n 
-0001330974 00000 n 
-0001331385 00000 n 
-0001379585 00000 n 
-0001380073 00000 n 
-0001380119 00000 n 
-0001380172 00000 n 
-0001380226 00000 n 
-0001380275 00000 n 
-0001380413 00000 n 
-0001380555 00000 n 
-0001380696 00000 n 
-0001380837 00000 n 
-0001380976 00000 n 
-0001432284 00000 n 
-0001432780 00000 n 
-0001432826 00000 n 
-0001432981 00000 n 
-0001433118 00000 n 
-0001433267 00000 n 
-0001433411 00000 n 
-0001433460 00000 n 
-0001433601 00000 n 
-0001433655 00000 n 
-0001433709 00000 n 
-0001433838 00000 n 
-0001433887 00000 n 
-0001485471 00000 n 
-0001485991 00000 n 
-0001486126 00000 n 
-0001486274 00000 n 
-0001486323 00000 n 
-0001486458 00000 n 
-0001486610 00000 n 
-0001486659 00000 n 
-0001486800 00000 n 
-0001486944 00000 n 
-0001487091 00000 n 
-0001487237 00000 n 
-0001487393 00000 n 
-0001542082 00000 n 
-0001542674 00000 n 
-0001542822 00000 n 
-0001542970 00000 n 
-0001543118 00000 n 
-0001543266 00000 n 
-0001543416 00000 n 
-0001543568 00000 n 
-0001543718 00000 n 
-0001543870 00000 n 
-0001544024 00000 n 
-0001544178 00000 n 
-0001544319 00000 n 
-0001544473 00000 n 
-0001544627 00000 n 
-0001544770 00000 n 
-0001544819 00000 n 
-0001544990 00000 n 
-0001545039 00000 n 
-0001546202 00000 n 
-0001546386 00000 n 
-0001546574 00000 n 
-0001546764 00000 n 
-0001597561 00000 n 
-0001598073 00000 n 
-0001598119 00000 n 
-0001598290 00000 n 
-0001598339 00000 n 
-0001598473 00000 n 
-0001598613 00000 n 
-0001598763 00000 n 
-0001598938 00000 n 
+0000528216 00000 n 
+0000528267 00000 n 
+0000528472 00000 n 
+0000528519 00000 n 
+0000528571 00000 n 
+0000528754 00000 n 
+0000528806 00000 n 
+0000528988 00000 n 
+0000529040 00000 n 
+0000529204 00000 n 
+0000529256 00000 n 
+0000529420 00000 n 
+0000529472 00000 n 
+0000529522 00000 n 
+0000529569 00000 n 
+0000529740 00000 n 
+0000529926 00000 n 
+0000530117 00000 n 
+0000582933 00000 n 
+0000583346 00000 n 
+0000583392 00000 n 
+0000583439 00000 n 
+0000583488 00000 n 
+0000609445 00000 n 
+0000609832 00000 n 
+0000646925 00000 n 
+0000647339 00000 n 
+0000647385 00000 n 
+0000647432 00000 n 
+0000647531 00000 n 
+0000647580 00000 n 
+0000691570 00000 n 
+0000692126 00000 n 
+0000692175 00000 n 
+0000692319 00000 n 
+0000692466 00000 n 
+0000692623 00000 n 
+0000692779 00000 n 
+0000692828 00000 n 
+0000692970 00000 n 
+0000693109 00000 n 
+0000693263 00000 n 
+0000693421 00000 n 
+0000693570 00000 n 
+0000693717 00000 n 
+0000693865 00000 n 
+0000694022 00000 n 
+0000694166 00000 n 
+0000694304 00000 n 
+0000694456 00000 n 
+0000745372 00000 n 
+0000745940 00000 n 
+0000746044 00000 n 
+0000746187 00000 n 
+0000746330 00000 n 
+0000746379 00000 n 
+0000746708 00000 n 
+0000746843 00000 n 
+0000746990 00000 n 
+0000747153 00000 n 
+0000747302 00000 n 
+0000747350 00000 n 
+0000747498 00000 n 
+0000747664 00000 n 
+0000747823 00000 n 
+0000747977 00000 n 
+0000748121 00000 n 
+0000748253 00000 n 
+0000748405 00000 n 
+0000792696 00000 n 
+0000793184 00000 n 
+0000793346 00000 n 
+0000793505 00000 n 
+0000793656 00000 n 
+0000842139 00000 n 
+0000842634 00000 n 
+0000842772 00000 n 
+0000842932 00000 n 
+0000843079 00000 n 
+0000843128 00000 n 
+0000843272 00000 n 
+0000843431 00000 n 
+0000843579 00000 n 
+0000843737 00000 n 
+0000843880 00000 n 
+0000844037 00000 n 
+0000887663 00000 n 
+0000888126 00000 n 
+0000888284 00000 n 
+0000888442 00000 n 
+0000888590 00000 n 
+0000888738 00000 n 
+0000888886 00000 n 
+0000888935 00000 n 
+0001064469 00000 n 
+0001064886 00000 n 
+0001064993 00000 n 
+0001117952 00000 n 
+0001118386 00000 n 
+0001118432 00000 n 
+0001118479 00000 n 
+0001118525 00000 n 
+0001118574 00000 n 
+0001118623 00000 n 
+0001118760 00000 n 
+0001118895 00000 n 
+0001119030 00000 n 
+0001119079 00000 n 
+0001186285 00000 n 
+0001186812 00000 n 
+0001186954 00000 n 
+0001187096 00000 n 
+0001187262 00000 n 
+0001187397 00000 n 
+0001187532 00000 n 
+0001187581 00000 n 
+0001187720 00000 n 
+0001187863 00000 n 
+0001188011 00000 n 
+0001188159 00000 n 
+0001188319 00000 n 
+0001188477 00000 n 
+0001188637 00000 n 
+0001188797 00000 n 
+0001188846 00000 n 
+0001257915 00000 n 
+0001258450 00000 n 
+0001258587 00000 n 
+0001258722 00000 n 
+0001258857 00000 n 
+0001259000 00000 n 
+0001259141 00000 n 
+0001259292 00000 n 
+0001259443 00000 n 
+0001259594 00000 n 
+0001259641 00000 n 
+0001260240 00000 n 
+0001260397 00000 n 
+0001260546 00000 n 
+0001260679 00000 n 
+0001260814 00000 n 
+0001260949 00000 n 
+0001261087 00000 n 
+0001261136 00000 n 
+0001328713 00000 n 
+0001329248 00000 n 
+0001329401 00000 n 
+0001329548 00000 n 
+0001329695 00000 n 
+0001329840 00000 n 
+0001329975 00000 n 
+0001330110 00000 n 
+0001330245 00000 n 
+0001330383 00000 n 
+0001330432 00000 n 
+0001330583 00000 n 
+0001330718 00000 n 
+0001330853 00000 n 
+0001330988 00000 n 
+0001331126 00000 n 
+0001331264 00000 n 
+0001331313 00000 n 
+0001331724 00000 n 
+0001379924 00000 n 
+0001380412 00000 n 
+0001380458 00000 n 
+0001380511 00000 n 
+0001380565 00000 n 
+0001380614 00000 n 
+0001380752 00000 n 
+0001380894 00000 n 
+0001381035 00000 n 
+0001381176 00000 n 
+0001381315 00000 n 
+0001432623 00000 n 
+0001433119 00000 n 
+0001433165 00000 n 
+0001433320 00000 n 
+0001433457 00000 n 
+0001433606 00000 n 
+0001433750 00000 n 
+0001433799 00000 n 
+0001433940 00000 n 
+0001433994 00000 n 
+0001434048 00000 n 
+0001434177 00000 n 
+0001434226 00000 n 
+0001485810 00000 n 
+0001486330 00000 n 
+0001486465 00000 n 
+0001486613 00000 n 
+0001486662 00000 n 
+0001486797 00000 n 
+0001486949 00000 n 
+0001486998 00000 n 
+0001487139 00000 n 
+0001487283 00000 n 
+0001487430 00000 n 
+0001487576 00000 n 
+0001487732 00000 n 
+0001542421 00000 n 
+0001543013 00000 n 
+0001543161 00000 n 
+0001543309 00000 n 
+0001543457 00000 n 
+0001543605 00000 n 
+0001543755 00000 n 
+0001543907 00000 n 
+0001544057 00000 n 
+0001544209 00000 n 
+0001544363 00000 n 
+0001544517 00000 n 
+0001544658 00000 n 
+0001544812 00000 n 
+0001544966 00000 n 
+0001545109 00000 n 
+0001545158 00000 n 
+0001545329 00000 n 
+0001545378 00000 n 
+0001545562 00000 n 
+0001545750 00000 n 
+0001545940 00000 n 
+0001596737 00000 n 
+0001597249 00000 n 
+0001597295 00000 n 
+0001598298 00000 n 
+0001598469 00000 n 
+0001598518 00000 n 
+0001598652 00000 n 
+0001598792 00000 n 
+0001598942 00000 n 
 0001599117 00000 n 
-0001599166 00000 n 
-0001599307 00000 n 
-0001599444 00000 n 
-0001644951 00000 n 
-0001645463 00000 n 
-0001645509 00000 n 
-0001645652 00000 n 
-0001645830 00000 n 
-0001646001 00000 n 
-0001646152 00000 n 
-0001646308 00000 n 
-0001646357 00000 n 
-0001646513 00000 n 
-0001646653 00000 n 
-0001646833 00000 n 
-0001646882 00000 n 
-0001695378 00000 n 
-0001695930 00000 n 
-0001696065 00000 n 
-0001696212 00000 n 
-0001696368 00000 n 
-0001696512 00000 n 
-0001696654 00000 n 
-0001696798 00000 n 
-0001696844 00000 n 
+0001599296 00000 n 
+0001599345 00000 n 
+0001599486 00000 n 
+0001599623 00000 n 
+0001645130 00000 n 
+0001645642 00000 n 
+0001645688 00000 n 
+0001645831 00000 n 
+0001646009 00000 n 
+0001646180 00000 n 
+0001646331 00000 n 
+0001646487 00000 n 
+0001646536 00000 n 
+0001646692 00000 n 
+0001646832 00000 n 
+0001647012 00000 n 
+0001647061 00000 n 
+0001695557 00000 n 
+0001696109 00000 n 
+0001696244 00000 n 
+0001696391 00000 n 
+0001696547 00000 n 
+0001696691 00000 n 
+0001696833 00000 n 
 0001696977 00000 n 
-0001697125 00000 n 
-0001697269 00000 n 
-0001697414 00000 n 
-0001697463 00000 n 
-0001697603 00000 n 
+0001697023 00000 n 
+0001697156 00000 n 
+0001697304 00000 n 
+0001697448 00000 n 
+0001697593 00000 n 
+0001697642 00000 n 
 0001697782 00000 n 
-0001697965 00000 n 
-0001698014 00000 n 
-0001747572 00000 n 
-0001748092 00000 n 
-0001748239 00000 n 
-0001748385 00000 n 
-0001748524 00000 n 
-0001748661 00000 n 
-0001748807 00000 n 
-0001748954 00000 n 
-0001749003 00000 n 
-0001749136 00000 n 
-0001749287 00000 n 
-0001749336 00000 n 
-0001749388 00000 n 
-0001749531 00000 n 
-0001797788 00000 n 
-0001798295 00000 n 
-0001798341 00000 n 
-0001798498 00000 n 
-0001798655 00000 n 
-0001798703 00000 n 
-0001799682 00000 n 
-0001799837 00000 n 
-0001799992 00000 n 
-0001800039 00000 n 
-0001800190 00000 n 
-0001800341 00000 n 
-0001800389 00000 n 
-0001800529 00000 n 
-0001800679 00000 n 
-0001800834 00000 n 
-0001800882 00000 n 
-0001801409 00000 n 
-0001852805 00000 n 
-0001853349 00000 n 
-0001853494 00000 n 
-0001853670 00000 n 
-0001853828 00000 n 
-0001853989 00000 n 
-0001854134 00000 n 
-0001854183 00000 n 
-0001854337 00000 n 
-0001854481 00000 n 
-0001854661 00000 n 
-0001854710 00000 n 
-0001854850 00000 n 
-0001855006 00000 n 
-0001855158 00000 n 
-0001855300 00000 n 
-0001905741 00000 n 
-0001906277 00000 n 
-0001906323 00000 n 
-0001906450 00000 n 
-0001906592 00000 n 
-0001906744 00000 n 
-0001906911 00000 n 
-0001907086 00000 n 
-0001907135 00000 n 
-0001907270 00000 n 
-0001907424 00000 n 
-0001907566 00000 n 
-0001907708 00000 n 
-0001907852 00000 n 
-0001907899 00000 n 
-0001908087 00000 n 
-0001958567 00000 n 
-0001959095 00000 n 
-0001959240 00000 n 
-0001959395 00000 n 
-0001959444 00000 n 
-0001959589 00000 n 
-0001959761 00000 n 
-0001959915 00000 n 
-0001960060 00000 n 
-0001960109 00000 n 
-0001960259 00000 n 
-0001960403 00000 n 
-0001960583 00000 n 
-0001960632 00000 n 
-0001960770 00000 n 
-0002011946 00000 n 
-0002012498 00000 n 
-0002012654 00000 n 
-0002012804 00000 n 
-0002012948 00000 n 
-0002012997 00000 n 
-0002013131 00000 n 
-0002013269 00000 n 
-0002013421 00000 n 
-0002013588 00000 n 
-0002013767 00000 n 
-0002013816 00000 n 
-0002014770 00000 n 
-0002014905 00000 n 
-0002015055 00000 n 
-0002015199 00000 n 
-0002015341 00000 n 
-0002015483 00000 n 
-0002015532 00000 n 
-0002058895 00000 n 
-0002059391 00000 n 
-0002059577 00000 n 
-0002059722 00000 n 
-0002059875 00000 n 
-0002059922 00000 n 
-0002059969 00000 n 
-0002060115 00000 n 
-0002060164 00000 n 
-0002060307 00000 n 
-0002060449 00000 n 
-0002060498 00000 n 
-0002107822 00000 n 
-0002108302 00000 n 
-0002108351 00000 n 
-0002108487 00000 n 
-0002108644 00000 n 
-0002108693 00000 n 
-0002108821 00000 n 
-0002108870 00000 n 
-0002109002 00000 n 
-0002155805 00000 n 
-0002156317 00000 n 
-0002156461 00000 n 
-0002156603 00000 n 
-0002156745 00000 n 
-0002156794 00000 n 
-0002156934 00000 n 
-0002157101 00000 n 
-0002157150 00000 n 
-0002157297 00000 n 
-0002157346 00000 n 
-0002157505 00000 n 
-0002157660 00000 n 
-0002157709 00000 n 
-0002209314 00000 n 
-0002209802 00000 n 
-0002209936 00000 n 
-0002209989 00000 n 
-0002210043 00000 n 
-0002210092 00000 n 
-0002210239 00000 n 
-0002210393 00000 n 
-0002210442 00000 n 
-0002210586 00000 n 
-0002210728 00000 n 
-0002210777 00000 n 
-0002256092 00000 n 
-0002256571 00000 n 
-0002256715 00000 n 
-0002256857 00000 n 
-0002257001 00000 n 
-0002257050 00000 n 
-0002257103 00000 n 
-0002257156 00000 n 
-0002257298 00000 n 
-0002257441 00000 n 
-0002257584 00000 n 
-0002257633 00000 n 
-0002257682 00000 n 
-0002257826 00000 n 
-0002313151 00000 n 
-0002313582 00000 n 
-0002313631 00000 n 
-0002313680 00000 n 
-0002313729 00000 n 
-0002313871 00000 n 
-0002375087 00000 n 
-0002375487 00000 n 
-0002375536 00000 n 
-0002376144 00000 n 
-0002376193 00000 n 
-0002376242 00000 n 
-0002421087 00000 n 
-0002421534 00000 n 
-0002421580 00000 n 
-0002421714 00000 n 
-0002421761 00000 n 
-0002421895 00000 n 
-0002421944 00000 n 
-0002422080 00000 n 
-0002422129 00000 n 
-0002467801 00000 n 
-0002468360 00000 n 
-0002468406 00000 n 
-0002468543 00000 n 
-0002468589 00000 n 
-0002468731 00000 n 
-0002468874 00000 n 
-0002469036 00000 n 
-0002469197 00000 n 
-0002469332 00000 n 
-0002469465 00000 n 
-0002469612 00000 n 
-0002469745 00000 n 
-0002469892 00000 n 
-0002469941 00000 n 
-0002470084 00000 n 
-0002470230 00000 n 
-0002470367 00000 n 
-0002470502 00000 n 
-0002470651 00000 n 
-0002470804 00000 n 
-0002470940 00000 n 
-0002523720 00000 n 
-0002524194 00000 n 
-0002524345 00000 n 
-0002524494 00000 n 
-0002524645 00000 n 
-0002524796 00000 n 
-0002524951 00000 n 
-0002525101 00000 n 
-0002525254 00000 n 
-0002525303 00000 n 
-0002525350 00000 n 
-0002525484 00000 n 
-0002554573 00000 n 
-0002555007 00000 n 
-0002555141 00000 n 
-0002555277 00000 n 
-0002555326 00000 n 
-0002555477 00000 n 
-0002555599 00000 n 
-0002555723 00000 n 
-0002555849 00000 n 
-0002555976 00000 n 
-0002556097 00000 n 
-0002556219 00000 n 
-0002556339 00000 n 
-0002556460 00000 n 
-0002556589 00000 n 
-0002556719 00000 n 
-0002556854 00000 n 
-0002556990 00000 n 
-0002557110 00000 n 
-0002557232 00000 n 
-0002557357 00000 n 
-0002557483 00000 n 
-0002557613 00000 n 
-0002557744 00000 n 
-0002557870 00000 n 
-0002557997 00000 n 
-0002558127 00000 n 
-0002558258 00000 n 
-0002558388 00000 n 
-0002558519 00000 n 
-0002558651 00000 n 
-0002558784 00000 n 
-0002558918 00000 n 
-0002559053 00000 n 
-0002559178 00000 n 
-0002559305 00000 n 
-0002559444 00000 n 
-0002559584 00000 n 
-0002559717 00000 n 
-0002559851 00000 n 
-0002559985 00000 n 
-0002560121 00000 n 
-0002560254 00000 n 
-0002560388 00000 n 
-0002560524 00000 n 
-0002560661 00000 n 
-0002560784 00000 n 
-0002560908 00000 n 
-0002561030 00000 n 
-0002561153 00000 n 
-0002561282 00000 n 
-0002561412 00000 n 
-0002561549 00000 n 
-0002561687 00000 n 
-0002561820 00000 n 
-0002561954 00000 n 
-0002562088 00000 n 
-0002562223 00000 n 
-0002562361 00000 n 
-0002562499 00000 n 
-0002562636 00000 n 
-0002562773 00000 n 
-0002562915 00000 n 
-0002563058 00000 n 
-0002563190 00000 n 
-0002563323 00000 n 
-0002563454 00000 n 
-0002563585 00000 n 
-0002563714 00000 n 
-0002563844 00000 n 
-0002563966 00000 n 
-0002564089 00000 n 
-0002564227 00000 n 
-0002564366 00000 n 
-0002564484 00000 n 
-0002564604 00000 n 
-0002564740 00000 n 
-0002564877 00000 n 
-0002565017 00000 n 
-0002565158 00000 n 
-0002565292 00000 n 
-0002565427 00000 n 
-0002565561 00000 n 
-0002565696 00000 n 
-0002565846 00000 n 
-0002565997 00000 n 
-0002566145 00000 n 
-0002566294 00000 n 
-0002566437 00000 n 
-0002566581 00000 n 
-0002566709 00000 n 
-0002566838 00000 n 
-0002566966 00000 n 
-0002567095 00000 n 
-0002567238 00000 n 
-0002567382 00000 n 
-0002567521 00000 n 
-0002567661 00000 n 
-0002567796 00000 n 
-0002567932 00000 n 
-0002568077 00000 n 
-0002568223 00000 n 
-0002568365 00000 n 
-0002568508 00000 n 
-0002568647 00000 n 
-0002568787 00000 n 
-0002568952 00000 n 
-0002569118 00000 n 
-0002569292 00000 n 
-0002569467 00000 n 
-0002569632 00000 n 
-0002569798 00000 n 
-0002569959 00000 n 
-0002570121 00000 n 
-0002570252 00000 n 
-0002570384 00000 n 
-0002570535 00000 n 
-0002570687 00000 n 
-0002570872 00000 n 
-0002571058 00000 n 
-0002571235 00000 n 
-0002571413 00000 n 
-0002571552 00000 n 
-0002571692 00000 n 
-0002571865 00000 n 
-0002572039 00000 n 
-0002572195 00000 n 
-0002572352 00000 n 
-0002572506 00000 n 
-0002572662 00000 n 
-0002572797 00000 n 
-0002572933 00000 n 
-0002573105 00000 n 
-0002573278 00000 n 
-0002573447 00000 n 
-0002573618 00000 n 
-0002573784 00000 n 
-0002573951 00000 n 
-0002574100 00000 n 
-0002574250 00000 n 
-0002574398 00000 n 
-0002574547 00000 n 
-0002574731 00000 n 
-0002574915 00000 n 
-0002575099 00000 n 
-0002575283 00000 n 
-0002575456 00000 n 
-0002575630 00000 n 
-0002575806 00000 n 
-0002575983 00000 n 
-0002576159 00000 n 
-0002576337 00000 n 
-0002576482 00000 n 
-0002576628 00000 n 
-0002576808 00000 n 
-0002576989 00000 n 
-0002577169 00000 n 
-0002577350 00000 n 
-0002577518 00000 n 
-0002577687 00000 n 
-0002577858 00000 n 
-0002578030 00000 n 
-0002578202 00000 n 
-0002578376 00000 n 
-0002578505 00000 n 
-0002578635 00000 n 
-0002578781 00000 n 
-0002578928 00000 n 
-0002579068 00000 n 
-0002579210 00000 n 
-0002579363 00000 n 
-0002579517 00000 n 
-0002579670 00000 n 
-0002579824 00000 n 
-0002579965 00000 n 
-0002580107 00000 n 
-0002580262 00000 n 
-0002580418 00000 n 
-0002580561 00000 n 
-0002580705 00000 n 
-0002580848 00000 n 
-0002580992 00000 n 
-0002581171 00000 n 
-0002581351 00000 n 
-0002581482 00000 n 
-0002581614 00000 n 
-0002581767 00000 n 
-0002581921 00000 n 
-0002582085 00000 n 
-0002582250 00000 n 
-0002582432 00000 n 
-0002582615 00000 n 
-0002582741 00000 n 
-0002582868 00000 n 
-0002582993 00000 n 
-0002583119 00000 n 
-0002583266 00000 n 
-0002583414 00000 n 
-0002583551 00000 n 
-0002583689 00000 n 
-0002583830 00000 n 
-0002583972 00000 n 
-0002584103 00000 n 
-0002584236 00000 n 
-0002584377 00000 n 
-0002584519 00000 n 
-0002584652 00000 n 
-0002584786 00000 n 
-0002584910 00000 n 
-0002585035 00000 n 
-0002585171 00000 n 
-0002585307 00000 n 
-0002585445 00000 n 
-0002585583 00000 n 
-0002585721 00000 n 
-0002585859 00000 n 
-0002585988 00000 n 
-0002586117 00000 n 
-0002586256 00000 n 
-0002586396 00000 n 
-0002586538 00000 n 
-0002586680 00000 n 
-0002586809 00000 n 
-0002586938 00000 n 
-0002587078 00000 n 
-0002587219 00000 n 
-0002587364 00000 n 
-0002587510 00000 n 
-0002587653 00000 n 
-0002587796 00000 n 
-0002587875 00000 n 
-0002588072 00000 n 
-0002588264 00000 n 
-0002588432 00000 n 
-0002588646 00000 n 
-0002588805 00000 n 
-0002588972 00000 n 
-0002589161 00000 n 
-0002589417 00000 n 
-0002589582 00000 n 
-0002589777 00000 n 
-0002589992 00000 n 
-0002590191 00000 n 
-0002590406 00000 n 
-0002590625 00000 n 
-0002590849 00000 n 
-0002591077 00000 n 
-0002591262 00000 n 
-0002591520 00000 n 
-0002591733 00000 n 
-0002591968 00000 n 
-0002592181 00000 n 
-0002592431 00000 n 
-0002592595 00000 n 
-0002592761 00000 n 
-0002593015 00000 n 
-0002593235 00000 n 
-0002593455 00000 n 
-0002593683 00000 n 
-0002593911 00000 n 
-0002594135 00000 n 
-0002594394 00000 n 
-0002594634 00000 n 
-0002594836 00000 n 
-0002595071 00000 n 
-0002595268 00000 n 
-0002595477 00000 n 
-0002595670 00000 n 
-0002595888 00000 n 
-0002596136 00000 n 
-0002596360 00000 n 
-0002596584 00000 n 
-0002596874 00000 n 
-0002597158 00000 n 
-0002597412 00000 n 
-0002597646 00000 n 
-0002597858 00000 n 
-0002598048 00000 n 
-0002598219 00000 n 
-0002598484 00000 n 
-0002598642 00000 n 
-0002598780 00000 n 
-0002599053 00000 n 
-0002599287 00000 n 
-0002599575 00000 n 
-0002599820 00000 n 
-0002600038 00000 n 
-0002600246 00000 n 
-0002600568 00000 n 
-0002600842 00000 n 
-0002601080 00000 n 
-0002601350 00000 n 
-0002601620 00000 n 
-0002601828 00000 n 
-0002602018 00000 n 
-0002602275 00000 n 
-0002602554 00000 n 
-0002602841 00000 n 
-0002603097 00000 n 
-0002603388 00000 n 
-0002603704 00000 n 
-0002603978 00000 n 
-0002604266 00000 n 
-0002604503 00000 n 
-0002604755 00000 n 
-0002604995 00000 n 
-0002605286 00000 n 
-0002605560 00000 n 
-0002605848 00000 n 
-0002606088 00000 n 
-0002606340 00000 n 
-0002606582 00000 n 
-0002606814 00000 n 
-0002607074 00000 n 
-0002607359 00000 n 
-0002607533 00000 n 
-0002607707 00000 n 
-0002607988 00000 n 
-0002608152 00000 n 
-0002608420 00000 n 
-0002608717 00000 n 
-0002608977 00000 n 
-0002609189 00000 n 
-0002609522 00000 n 
-0002609688 00000 n 
-0002609938 00000 n 
-0002610120 00000 n 
-0002610345 00000 n 
-0002610619 00000 n 
-0002610863 00000 n 
-0002611115 00000 n 
-0002611327 00000 n 
-0002611579 00000 n 
-0002611781 00000 n 
-0002611968 00000 n 
-0002612179 00000 n 
-0002612417 00000 n 
-0002612653 00000 n 
-0002612843 00000 n 
-0002613163 00000 n 
-0002613382 00000 n 
-0002613581 00000 n 
-0002613883 00000 n 
-0002614245 00000 n 
-0002614603 00000 n 
-0002615448 00000 n 
-0002615493 00000 n 
-0002615770 00000 n 
-0002616047 00000 n 
-0002616320 00000 n 
-0002616593 00000 n 
-0002622788 00000 n 
-0002623017 00000 n 
-0002624372 00000 n 
-0002625289 00000 n 
-0002633627 00000 n 
-0002633847 00000 n 
-0002635202 00000 n 
-0002636121 00000 n 
-0002644033 00000 n 
-0002644258 00000 n 
-0002645613 00000 n 
-0002646531 00000 n 
-0002653499 00000 n 
-0002653716 00000 n 
-0002655071 00000 n 
-0002655987 00000 n 
-0002659753 00000 n 
-0002659978 00000 n 
-0002660281 00000 n 
-0002661196 00000 n 
-0002662199 00000 n 
-0002662421 00000 n 
-0002662724 00000 n 
-0002663863 00000 n 
-0002672836 00000 n 
-0002673060 00000 n 
-0002674415 00000 n 
-0002675330 00000 n 
-0002678993 00000 n 
-0002679213 00000 n 
-0002679516 00000 n 
-0002680431 00000 n 
-0002683896 00000 n 
-0002684120 00000 n 
-0002684430 00000 n 
-0002685345 00000 n 
-0002688866 00000 n 
-0002689087 00000 n 
-0002690442 00000 n 
+0001697961 00000 n 
+0001698144 00000 n 
+0001698193 00000 n 
+0001747751 00000 n 
+0001748271 00000 n 
+0001748418 00000 n 
+0001748564 00000 n 
+0001748703 00000 n 
+0001748840 00000 n 
+0001748986 00000 n 
+0001749133 00000 n 
+0001749182 00000 n 
+0001749315 00000 n 
+0001749466 00000 n 
+0001749515 00000 n 
+0001749567 00000 n 
+0001749710 00000 n 
+0001797967 00000 n 
+0001798474 00000 n 
+0001798520 00000 n 
+0001798677 00000 n 
+0001798834 00000 n 
+0001798882 00000 n 
+0001799037 00000 n 
+0001799192 00000 n 
+0001799239 00000 n 
+0001800075 00000 n 
+0001800226 00000 n 
+0001800377 00000 n 
+0001800425 00000 n 
+0001800996 00000 n 
+0001801136 00000 n 
+0001801286 00000 n 
+0001801441 00000 n 
+0001801489 00000 n 
+0001852885 00000 n 
+0001853429 00000 n 
+0001853574 00000 n 
+0001853750 00000 n 
+0001853908 00000 n 
+0001854069 00000 n 
+0001854214 00000 n 
+0001854263 00000 n 
+0001854417 00000 n 
+0001854561 00000 n 
+0001854741 00000 n 
+0001854790 00000 n 
+0001854930 00000 n 
+0001855086 00000 n 
+0001855238 00000 n 
+0001855380 00000 n 
+0001905821 00000 n 
+0001906357 00000 n 
+0001906403 00000 n 
+0001906530 00000 n 
+0001906672 00000 n 
+0001906824 00000 n 
+0001906991 00000 n 
+0001907166 00000 n 
+0001907215 00000 n 
+0001907350 00000 n 
+0001907504 00000 n 
+0001907646 00000 n 
+0001907788 00000 n 
+0001907932 00000 n 
+0001907979 00000 n 
+0001908167 00000 n 
+0001958647 00000 n 
+0001959175 00000 n 
+0001959320 00000 n 
+0001959475 00000 n 
+0001959524 00000 n 
+0001959669 00000 n 
+0001959841 00000 n 
+0001959995 00000 n 
+0001960140 00000 n 
+0001960189 00000 n 
+0001960339 00000 n 
+0001960483 00000 n 
+0001960663 00000 n 
+0001960712 00000 n 
+0001960850 00000 n 
+0002012026 00000 n 
+0002012578 00000 n 
+0002012734 00000 n 
+0002012884 00000 n 
+0002013028 00000 n 
+0002013077 00000 n 
+0002013211 00000 n 
+0002013349 00000 n 
+0002013501 00000 n 
+0002013668 00000 n 
+0002013847 00000 n 
+0002013896 00000 n 
+0002014031 00000 n 
+0002014181 00000 n 
+0002014325 00000 n 
+0002014467 00000 n 
+0002014609 00000 n 
+0002014658 00000 n 
+0002015541 00000 n 
+0002058904 00000 n 
+0002059400 00000 n 
+0002059586 00000 n 
+0002059731 00000 n 
+0002059884 00000 n 
+0002059931 00000 n 
+0002059978 00000 n 
+0002060124 00000 n 
+0002060173 00000 n 
+0002060316 00000 n 
+0002060458 00000 n 
+0002060507 00000 n 
+0002107831 00000 n 
+0002108311 00000 n 
+0002108360 00000 n 
+0002108496 00000 n 
+0002108653 00000 n 
+0002108702 00000 n 
+0002108830 00000 n 
+0002108879 00000 n 
+0002109011 00000 n 
+0002155814 00000 n 
+0002156326 00000 n 
+0002156470 00000 n 
+0002156612 00000 n 
+0002156754 00000 n 
+0002156803 00000 n 
+0002156943 00000 n 
+0002157110 00000 n 
+0002157159 00000 n 
+0002157306 00000 n 
+0002157355 00000 n 
+0002157514 00000 n 
+0002157669 00000 n 
+0002157718 00000 n 
+0002209323 00000 n 
+0002209811 00000 n 
+0002209945 00000 n 
+0002209998 00000 n 
+0002210052 00000 n 
+0002210101 00000 n 
+0002210248 00000 n 
+0002210402 00000 n 
+0002210451 00000 n 
+0002210595 00000 n 
+0002210737 00000 n 
+0002210786 00000 n 
+0002256101 00000 n 
+0002256580 00000 n 
+0002256724 00000 n 
+0002256866 00000 n 
+0002257010 00000 n 
+0002257059 00000 n 
+0002257112 00000 n 
+0002257165 00000 n 
+0002257307 00000 n 
+0002257450 00000 n 
+0002257593 00000 n 
+0002257642 00000 n 
+0002257691 00000 n 
+0002257835 00000 n 
+0002313160 00000 n 
+0002313591 00000 n 
+0002313640 00000 n 
+0002313689 00000 n 
+0002313738 00000 n 
+0002314346 00000 n 
+0002314488 00000 n 
+0002375704 00000 n 
+0002376104 00000 n 
+0002376153 00000 n 
+0002376202 00000 n 
+0002376251 00000 n 
+0002421096 00000 n 
+0002421543 00000 n 
+0002421589 00000 n 
+0002421723 00000 n 
+0002421770 00000 n 
+0002421904 00000 n 
+0002421953 00000 n 
+0002422089 00000 n 
+0002422138 00000 n 
+0002467810 00000 n 
+0002468369 00000 n 
+0002468415 00000 n 
+0002468552 00000 n 
+0002468598 00000 n 
+0002468740 00000 n 
+0002468883 00000 n 
+0002469045 00000 n 
+0002469206 00000 n 
+0002469341 00000 n 
+0002469474 00000 n 
+0002469621 00000 n 
+0002469754 00000 n 
+0002469901 00000 n 
+0002469950 00000 n 
+0002470093 00000 n 
+0002470239 00000 n 
+0002470376 00000 n 
+0002470511 00000 n 
+0002470660 00000 n 
+0002470813 00000 n 
+0002470949 00000 n 
+0002523729 00000 n 
+0002524203 00000 n 
+0002524354 00000 n 
+0002524503 00000 n 
+0002524654 00000 n 
+0002524805 00000 n 
+0002524960 00000 n 
+0002525110 00000 n 
+0002525263 00000 n 
+0002525312 00000 n 
+0002525359 00000 n 
+0002525493 00000 n 
+0002554582 00000 n 
+0002555016 00000 n 
+0002555150 00000 n 
+0002555286 00000 n 
+0002555335 00000 n 
+0002555486 00000 n 
+0002555608 00000 n 
+0002555732 00000 n 
+0002555858 00000 n 
+0002555985 00000 n 
+0002556106 00000 n 
+0002556228 00000 n 
+0002556348 00000 n 
+0002556469 00000 n 
+0002556598 00000 n 
+0002556728 00000 n 
+0002556863 00000 n 
+0002556999 00000 n 
+0002557119 00000 n 
+0002557241 00000 n 
+0002557366 00000 n 
+0002557492 00000 n 
+0002557622 00000 n 
+0002557753 00000 n 
+0002557879 00000 n 
+0002558006 00000 n 
+0002558136 00000 n 
+0002558267 00000 n 
+0002558397 00000 n 
+0002558528 00000 n 
+0002558660 00000 n 
+0002558793 00000 n 
+0002558927 00000 n 
+0002559062 00000 n 
+0002559187 00000 n 
+0002559314 00000 n 
+0002559453 00000 n 
+0002559593 00000 n 
+0002559726 00000 n 
+0002559860 00000 n 
+0002559994 00000 n 
+0002560130 00000 n 
+0002560263 00000 n 
+0002560397 00000 n 
+0002560533 00000 n 
+0002560670 00000 n 
+0002560793 00000 n 
+0002560917 00000 n 
+0002561039 00000 n 
+0002561162 00000 n 
+0002561291 00000 n 
+0002561421 00000 n 
+0002561558 00000 n 
+0002561696 00000 n 
+0002561829 00000 n 
+0002561963 00000 n 
+0002562097 00000 n 
+0002562232 00000 n 
+0002562370 00000 n 
+0002562508 00000 n 
+0002562645 00000 n 
+0002562782 00000 n 
+0002562920 00000 n 
+0002563059 00000 n 
+0002563191 00000 n 
+0002563324 00000 n 
+0002563455 00000 n 
+0002563586 00000 n 
+0002563715 00000 n 
+0002563845 00000 n 
+0002563967 00000 n 
+0002564090 00000 n 
+0002564228 00000 n 
+0002564367 00000 n 
+0002564485 00000 n 
+0002564605 00000 n 
+0002564741 00000 n 
+0002564878 00000 n 
+0002565018 00000 n 
+0002565159 00000 n 
+0002565293 00000 n 
+0002565428 00000 n 
+0002565562 00000 n 
+0002565697 00000 n 
+0002565847 00000 n 
+0002565998 00000 n 
+0002566146 00000 n 
+0002566295 00000 n 
+0002566438 00000 n 
+0002566582 00000 n 
+0002566710 00000 n 
+0002566839 00000 n 
+0002566967 00000 n 
+0002567096 00000 n 
+0002567239 00000 n 
+0002567383 00000 n 
+0002567522 00000 n 
+0002567662 00000 n 
+0002567797 00000 n 
+0002567933 00000 n 
+0002568078 00000 n 
+0002568224 00000 n 
+0002568366 00000 n 
+0002568509 00000 n 
+0002568648 00000 n 
+0002568788 00000 n 
+0002568953 00000 n 
+0002569119 00000 n 
+0002569293 00000 n 
+0002569468 00000 n 
+0002569633 00000 n 
+0002569799 00000 n 
+0002569960 00000 n 
+0002570122 00000 n 
+0002570253 00000 n 
+0002570385 00000 n 
+0002570536 00000 n 
+0002570688 00000 n 
+0002570873 00000 n 
+0002571059 00000 n 
+0002571236 00000 n 
+0002571414 00000 n 
+0002571553 00000 n 
+0002571693 00000 n 
+0002571866 00000 n 
+0002572040 00000 n 
+0002572196 00000 n 
+0002572353 00000 n 
+0002572507 00000 n 
+0002572663 00000 n 
+0002572798 00000 n 
+0002572934 00000 n 
+0002573106 00000 n 
+0002573279 00000 n 
+0002573448 00000 n 
+0002573619 00000 n 
+0002573785 00000 n 
+0002573952 00000 n 
+0002574101 00000 n 
+0002574251 00000 n 
+0002574399 00000 n 
+0002574548 00000 n 
+0002574732 00000 n 
+0002574916 00000 n 
+0002575100 00000 n 
+0002575284 00000 n 
+0002575457 00000 n 
+0002575631 00000 n 
+0002575807 00000 n 
+0002575984 00000 n 
+0002576160 00000 n 
+0002576338 00000 n 
+0002576483 00000 n 
+0002576629 00000 n 
+0002576809 00000 n 
+0002576990 00000 n 
+0002577170 00000 n 
+0002577351 00000 n 
+0002577519 00000 n 
+0002577688 00000 n 
+0002577859 00000 n 
+0002578031 00000 n 
+0002578203 00000 n 
+0002578377 00000 n 
+0002578506 00000 n 
+0002578636 00000 n 
+0002578782 00000 n 
+0002578929 00000 n 
+0002579069 00000 n 
+0002579211 00000 n 
+0002579364 00000 n 
+0002579518 00000 n 
+0002579671 00000 n 
+0002579825 00000 n 
+0002579966 00000 n 
+0002580108 00000 n 
+0002580263 00000 n 
+0002580419 00000 n 
+0002580562 00000 n 
+0002580706 00000 n 
+0002580849 00000 n 
+0002580993 00000 n 
+0002581172 00000 n 
+0002581352 00000 n 
+0002581483 00000 n 
+0002581615 00000 n 
+0002581768 00000 n 
+0002581922 00000 n 
+0002582086 00000 n 
+0002582251 00000 n 
+0002582433 00000 n 
+0002582616 00000 n 
+0002582742 00000 n 
+0002582869 00000 n 
+0002582994 00000 n 
+0002583120 00000 n 
+0002583267 00000 n 
+0002583415 00000 n 
+0002583552 00000 n 
+0002583690 00000 n 
+0002583831 00000 n 
+0002583973 00000 n 
+0002584104 00000 n 
+0002584237 00000 n 
+0002584378 00000 n 
+0002584520 00000 n 
+0002584653 00000 n 
+0002584787 00000 n 
+0002584911 00000 n 
+0002585036 00000 n 
+0002585172 00000 n 
+0002585308 00000 n 
+0002585446 00000 n 
+0002585584 00000 n 
+0002585722 00000 n 
+0002585860 00000 n 
+0002585989 00000 n 
+0002586118 00000 n 
+0002586257 00000 n 
+0002586397 00000 n 
+0002586539 00000 n 
+0002586681 00000 n 
+0002586810 00000 n 
+0002586939 00000 n 
+0002587079 00000 n 
+0002587220 00000 n 
+0002587365 00000 n 
+0002587511 00000 n 
+0002587654 00000 n 
+0002587797 00000 n 
+0002587876 00000 n 
+0002588073 00000 n 
+0002588265 00000 n 
+0002588433 00000 n 
+0002588647 00000 n 
+0002588806 00000 n 
+0002588973 00000 n 
+0002589162 00000 n 
+0002589418 00000 n 
+0002589583 00000 n 
+0002589778 00000 n 
+0002589993 00000 n 
+0002590192 00000 n 
+0002590407 00000 n 
+0002590626 00000 n 
+0002590850 00000 n 
+0002591078 00000 n 
+0002591263 00000 n 
+0002591521 00000 n 
+0002591734 00000 n 
+0002591969 00000 n 
+0002592182 00000 n 
+0002592432 00000 n 
+0002592596 00000 n 
+0002592762 00000 n 
+0002593016 00000 n 
+0002593236 00000 n 
+0002593456 00000 n 
+0002593684 00000 n 
+0002593912 00000 n 
+0002594136 00000 n 
+0002594395 00000 n 
+0002594635 00000 n 
+0002594837 00000 n 
+0002595072 00000 n 
+0002595269 00000 n 
+0002595478 00000 n 
+0002595671 00000 n 
+0002595889 00000 n 
+0002596137 00000 n 
+0002596361 00000 n 
+0002596585 00000 n 
+0002596875 00000 n 
+0002597159 00000 n 
+0002597413 00000 n 
+0002597647 00000 n 
+0002597859 00000 n 
+0002598049 00000 n 
+0002598220 00000 n 
+0002598485 00000 n 
+0002598643 00000 n 
+0002598781 00000 n 
+0002599054 00000 n 
+0002599288 00000 n 
+0002599576 00000 n 
+0002599821 00000 n 
+0002600039 00000 n 
+0002600247 00000 n 
+0002600569 00000 n 
+0002600843 00000 n 
+0002601081 00000 n 
+0002601351 00000 n 
+0002601621 00000 n 
+0002601829 00000 n 
+0002602019 00000 n 
+0002602276 00000 n 
+0002602555 00000 n 
+0002602842 00000 n 
+0002603098 00000 n 
+0002603389 00000 n 
+0002603705 00000 n 
+0002603979 00000 n 
+0002604267 00000 n 
+0002604504 00000 n 
+0002604756 00000 n 
+0002604996 00000 n 
+0002605287 00000 n 
+0002605561 00000 n 
+0002605849 00000 n 
+0002606089 00000 n 
+0002606341 00000 n 
+0002606583 00000 n 
+0002606815 00000 n 
+0002607075 00000 n 
+0002607360 00000 n 
+0002607534 00000 n 
+0002607708 00000 n 
+0002607989 00000 n 
+0002608153 00000 n 
+0002608421 00000 n 
+0002608718 00000 n 
+0002608978 00000 n 
+0002609190 00000 n 
+0002609523 00000 n 
+0002609689 00000 n 
+0002609939 00000 n 
+0002610121 00000 n 
+0002610346 00000 n 
+0002610620 00000 n 
+0002610864 00000 n 
+0002611116 00000 n 
+0002611328 00000 n 
+0002611580 00000 n 
+0002611782 00000 n 
+0002611969 00000 n 
+0002612180 00000 n 
+0002612418 00000 n 
+0002612654 00000 n 
+0002612844 00000 n 
+0002613164 00000 n 
+0002613383 00000 n 
+0002613582 00000 n 
+0002613884 00000 n 
+0002614246 00000 n 
+0002614604 00000 n 
+0002615449 00000 n 
+0002615494 00000 n 
+0002615771 00000 n 
+0002616048 00000 n 
+0002616321 00000 n 
+0002616594 00000 n 
+0002622789 00000 n 
+0002623018 00000 n 
+0002624373 00000 n 
+0002625290 00000 n 
+0002633628 00000 n 
+0002633848 00000 n 
+0002635203 00000 n 
+0002636122 00000 n 
+0002644034 00000 n 
+0002644259 00000 n 
+0002645614 00000 n 
+0002646532 00000 n 
+0002653500 00000 n 
+0002653717 00000 n 
+0002655072 00000 n 
+0002655988 00000 n 
+0002659754 00000 n 
+0002659979 00000 n 
+0002660282 00000 n 
+0002661197 00000 n 
+0002662200 00000 n 
+0002662422 00000 n 
+0002662725 00000 n 
+0002663864 00000 n 
+0002672837 00000 n 
+0002673061 00000 n 
+0002674416 00000 n 
+0002675331 00000 n 
+0002678994 00000 n 
+0002679214 00000 n 
+0002679517 00000 n 
+0002680432 00000 n 
+0002683897 00000 n 
+0002684121 00000 n 
+0002684431 00000 n 
+0002685346 00000 n 
+0002688867 00000 n 
+0002689088 00000 n 
+0002690443 00000 n 
 trailer
 << /Size 954
 /Root 2 0 R
 /Info 1 0 R
 >>
 startxref
-2691357
+2691358
 %%EOF
